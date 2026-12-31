@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "first-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "NAVALNY##",
+    "#####E#A#",
+    "##AYLWIN#",
+    "#####C#D#",
+    "M#FARAGE#",
+    "I#R##S#R#",
+    "A#A##T#S#",
+    "MANDELSON",
+    "I#K##E#N#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "NAVALNY",
+      "clue": "This late dissident's prison destiny was the subject of a discussion with a Ukrainian filmmaker.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sergei Loznitsa: ‘Did Navalny believe dying in prison was his destiny?’",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NEWCASTLE",
+      "clue": "This Premier League club announced plans to leave St James' Park for a £1.3bn stadium.",
+      "topic": "sports",
+      "source": {
+        "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
+        "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "ANDERSON",
+      "clue": "This political figure joined in predicting dramatic civil disobedience over a broadcasting fee cut.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New BBC licence fee is really a tax cut – but try telling Kemi and Nige | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "AYLWIN",
+      "clue": "This journalist argues that CTE is hard-wired into collision sports and players should not have to sue.",
+      "topic": "sports",
+      "source": {
+        "title": "Court case has gone away but rugby’s mounting fears over brain injuries have not | Michael Aylwin",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/court-case-rugby-union-league-mounting-problem-brain-injured-players",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "MIAMI",
+      "clue": "This US city hosted the G20 meeting where an Australian leader met with a tech executive.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "FARAGE",
+      "clue": "This Reform politician predicted widespread civil disobedience over a revamped broadcasting levy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New BBC licence fee is really a tax cut – but try telling Kemi and Nige | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "FRANK",
+      "clue": "This manager described the prospect of extra fixtures as a horrendous calendar addition.",
+      "topic": "sports",
+      "source": {
+        "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+        "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MANDELSON",
+      "clue": "This political figure sparked a lobbying transparency overhaul after a Westminster scandal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NAVALNY"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "6D",
+          "guess": "FRANK"
+        },
+        {
+          "word": "4A",
+          "guess": "AYLWIN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NAVALNY"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "4A",
+          "guess": "AYLWIN"
+        },
+        {
+          "word": "5D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NAVALNY"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "3D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "4A",
+          "guess": "AYLWIN"
+        },
+        {
+          "word": "5D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "6A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "7A",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

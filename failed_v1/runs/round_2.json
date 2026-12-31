@@ -1,0 +1,241 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-18",
+    "grid": [
+      "HOSPITALS",
+      "O########",
+      "TRAINER#S",
+      "E#C#####E",
+      "L#CAPTAIN",
+      "##O#####A",
+      "#JUDGMENT",
+      "##N#####E",
+      "WATCHDOG#"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "HOSPITALS",
+        "clue": "Public health facilities affected by bid-rigging.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "HOTEL",
+        "clue": "London lodging where the actor sipped tea.",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I’ll be who I am and I’ll take the consequences’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+          "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "TRAINER",
+        "clue": "Andrew who inherited the British champion mantle.",
+        "topic": "sports",
+        "source": {
+          "title": "Trainers’ title winner Andrew Balding: ‘I’ve got a bit to go before I’m worthy of Desert Island Discs’",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/andrew-balding-trainer-horse-racing-interview",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "ACCOUNT",
+        "clue": "Online review profile created just to leave a low score.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+          "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "SENATE",
+        "clue": "Chamber proposed to replace the traditional House of Lords.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "answer": "CAPTAIN",
+        "clue": "South African leader whose dismissal contributed to a low score.",
+        "topic": "sports",
+        "source": {
+          "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "JUDGMENT",
+        "clue": "Sporting assessment skewed by lifelong aversions.",
+        "topic": "sports",
+        "source": {
+          "title": "Ian Robertson, sporting judgment and grappling rugby litigation | Letters",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/ian-robertson-sporting-judgment-and-grappling-rugby-litigation",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "WATCHDOG",
+        "clue": "Competition and Markets Authority regulator.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "published_date": "2026-12-18"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BALDING"
+          },
+          {
+            "word": "6A",
+            "guess": "JUDGMENT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 1
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "HOSPITALS"
+          },
+          {
+            "word": "4D",
+            "guess": "SENATE"
+          },
+          {
+            "word": "7A",
+            "guess": "WATCHDOG"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 3
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For answers in the headline, use partial wordplay or synonyms rather than direct lifts to challenge non-topic readers. For answers outside the headline, anchor clues in widely known contextual details from the article's opening paragraph rather than deep trivia, ensuring topic fans can solve them while giving casual headline readers a fair deduction path."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+  },
+  "lesson": "Topic fans failed when clues relied on obscure article details, while non-topic readers failed because headline clues used synonyms that were too vague without wider context."
+}

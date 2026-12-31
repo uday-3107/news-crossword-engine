@@ -1,0 +1,5 @@
+{
+ "topic_mix": {"sports": 3, "entertainment": 2, "current_affairs": 3},
+ "headline_answers": 4,
+ "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+}

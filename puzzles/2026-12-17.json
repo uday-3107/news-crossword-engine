@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "dev-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#########",
+    "#########",
+    "###ROCK##",
+    "###E###M#",
+    "#M#CARBON",
+    "#E#O#E#T#",
+    "#M#R#S#H#",
+    "GOLD#EYES",
+    "###S#T#R#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "ROCK",
+      "clue": "Genre used to describe the new 007.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "RECORDS",
+      "clue": "Two world marks set by the Australian star.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "MOTHER",
+      "clue": "Janelle, who phoned the talent spotter.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "MEMO",
+      "clue": "A top secret written communication.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "CARBON",
+      "clue": "Capture scheme funding is being scrapped.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "RESET",
+      "clue": "Burnham's goal for the British state.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GOLD",
+      "clue": "Medal colour won 12 times by Pallister.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "EYES",
+      "clue": "Where the new Bond will show humour.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROCK"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORDS"
+        },
+        {
+          "word": "6A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "2D",
+          "guess": "PALMER"
+        },
+        {
+          "word": "3D",
+          "guess": "MEMO"
+        },
+        {
+          "word": "4A",
+          "guess": "CARBON"
+        },
+        {
+          "word": "7A",
+          "guess": "FILM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROCK"
+        },
+        {
+          "word": "7A",
+          "guess": "EYES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MEMO"
+        },
+        {
+          "word": "4A",
+          "guess": "CARBON"
+        },
+        {
+          "word": "5D",
+          "guess": "RESET"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

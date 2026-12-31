@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "first-2026-12-26",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#P###B###",
+    "JAMBOREE#",
+    "#R###I#G#",
+    "TSHIUNZA#",
+    "#O###E#N#",
+    "#N####T##",
+    "#SADIKI##",
+    "######C##",
+    "COLOGNE##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PARSONS",
+      "clue": "Young director who topped the US box office with an inventive online-born horror movie.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BRINE",
+      "clue": "Salty liquid inspiring a popular new trend in non-alcoholic Christmas drink sales.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "JAMBOREE",
+      "clue": "Family videogame featured in the year-end home entertainment guide.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "EGAN",
+      "clue": "Hull player whose controversial goal earned his side a point against Liverpool.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "TSHIUNZA",
+      "clue": "Sale player whose late red card helped swing the Prem match.",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "TICE",
+      "clue": "Politician awarded a tongue-in-cheek prize for romance in John Crace's alternative awards.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SADIKI",
+      "clue": "Noah who scored to help Sunderland defeat Everton and extend their winless run.",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COLOGNE",
+      "clue": "German city facing the end of a century of Ford vehicle manufacturing.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "4D",
+          "guess": "EGAN"
+        },
+        {
+          "word": "5A",
+          "guess": "TSHIUNZA"
+        },
+        {
+          "word": "6D",
+          "guess": "KEIR"
+        },
+        {
+          "word": "7A",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PARSONS"
+        },
+        {
+          "word": "2D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "4D",
+          "guess": "EGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "KEIR"
+        },
+        {
+          "word": "7A",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "4D",
+          "guess": "EGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "TICE"
+        },
+        {
+          "word": "7A",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-18",
+    "grid": [
+      "#W#####H#",
+      "#C####SAN",
+      "BAKER##M#",
+      "R#E#O##P#",
+      "O#M#B##S#",
+      "O#P#E##H#",
+      "K#T#R##I#",
+      "##O#T##R#",
+      "VANCOUVER"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "WCA",
+        "clue": "Association criticising the ECB over Harry Brook's blocked move.",
+        "topic": "sports",
+        "source": {
+          "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "answer": "HAMPSHIRE",
+        "clue": "County where Park House Stables near Watership Down is located.",
+        "topic": "sports",
+        "source": {
+          "title": "Trainers’ title winner Andrew Balding: ‘I’ve got a bit to go before I’m worthy of Desert Island Discs’",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/andrew-balding-trainer-horse-racing-interview",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 7,
+        "answer": "SAN",
+        "clue": "City where Spartan Stadium hosted a memorable 1979 soccer match.",
+        "topic": "sports",
+        "source": {
+          "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
+          "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "BAKER",
+        "clue": "Sonny became a new IPL millionaire and destructive bowler against South Africa.",
+        "topic": "sports",
+        "source": {
+          "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "BROOK",
+        "clue": "Harry faced an ECB refusal allowing him to play in the Pakistan Super League.",
+        "topic": "sports",
+        "source": {
+          "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "KEMPTON",
+        "clue": "Racecourse hosting the double that gave Andrew Balding an unassailable lead.",
+        "topic": "sports",
+        "source": {
+          "title": "Trainers’ title winner Andrew Balding: ‘I’ve got a bit to go before I’m worthy of Desert Island Discs’",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/andrew-balding-trainer-horse-racing-interview",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "ROBERTO",
+        "clue": "Manager praised as a nice man but an uninspiring choice for the USMNT.",
+        "topic": "sports",
+        "source": {
+          "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "VANCOUVER",
+        "clue": "Canadian club hosting the league championship on a maligned pitch.",
+        "topic": "sports",
+        "source": {
+          "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
+          "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
+          "published_date": "2026-12-18"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "WCA"
+          },
+          {
+            "word": "2D",
+            "guess": "HAMPSHIRE"
+          },
+          {
+            "word": "4D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "7A",
+            "guess": "VANCOUVER"
+          },
+          {
+            "word": "3A",
+            "guess": "SAN"
+          },
+          {
+            "word": "4A",
+            "guess": "BAKER"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "VANCOUVER"
+          },
+          {
+            "word": "4A",
+            "guess": "BAKER"
+          },
+          {
+            "word": "4D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "1D",
+            "guess": "PCA"
+          },
+          {
+            "word": "2D",
+            "guess": "HAMPSHIRE"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "3A",
+            "guess": "LAX"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "BAKER"
+          },
+          {
+            "word": "4D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "7A",
+            "guess": "VANCOUVER"
+          },
+          {
+            "word": "2D",
+            "guess": "HAMPSHIRE"
+          },
+          {
+            "word": "3A",
+            "guess": "EAS"
+          },
+          {
+            "word": "6D",
+            "guess": "ROBERTO"
+          },
+          {
+            "word": "1D",
+            "guess": "PCA"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-topic readers, ensure clues rely solely on headline details rather than buried article facts.",
+    "lessons": [
+      "For non-topic readers, ensure clues rely solely on headline details rather than buried article facts."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for obscure proper nouns contain clearer contextual hints from the full article so headline readers can still solve them.",
+    "lessons": [
+      "Ensure non-headline clues for obscure proper nouns contain clearer contextual hints from the full article so headline readers can still solve them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Ensure non-headline clues for obscure proper nouns contain clearer contextual hints from the full article so headline readers can still solve them.",
+  "built_on_round": 1
+}

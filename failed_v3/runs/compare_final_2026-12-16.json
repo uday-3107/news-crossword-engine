@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "S##M#####",
+    "CATALAN#A",
+    "R##N####N",
+    "OLID#R##D",
+    "O##E#U##E",
+    "GALLAGHER",
+    "E##S#B##S",
+    "###O#Y##O",
+    "STAN####N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SCROOGE",
+      "clue": "Which miserly term describes the festive fixtures with the fewest goals?",
+      "topic": "sports",
+      "source": {
+        "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+        "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MANDELSON",
+      "clue": "Following which political scandal is the government bringing in lobbying transparency laws?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "CATALAN",
+      "clue": "Which football federation hosted the unique coaching class of 2016-17?",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+        "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ANDERSON",
+      "clue": "Which MP joined Nigel Farage in predicting civil disobedience over the licence fee?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New BBC licence fee is really a tax cut – but try telling Kemi and Nige | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "OLID",
+      "clue": "Which Manchester United head coach is defying early career prejudices?",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+        "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "RUGBY",
+      "clue": "Which collision sport faces mounting fears over player brain injuries?",
+      "topic": "sports",
+      "source": {
+        "title": "Court case has gone away but rugby’s mounting fears over brain injuries have not | Michael Aylwin",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/court-case-rugby-union-league-mounting-problem-brain-injured-players",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "GALLAGHER",
+      "clue": "Which outspoken rock star dismissed the band with the insult 'little spunkbubbles'?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
+        "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "STAN",
+      "clue": "Which actor is set to star as Volodymyr Zelenskyy in a new biopic?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CATALAN"
+        },
+        {
+          "word": "5A",
+          "guess": "OLID"
+        },
+        {
+          "word": "6D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "8A",
+          "guess": "STAN"
+        },
+        {
+          "word": "2D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "1D",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "4D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "5A",
+          "guess": "OLID"
+        },
+        {
+          "word": "6D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "7A",
+          "guess": "GALLAGHER"
+        },
+        {
+          "word": "8A",
+          "guess": "STAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "5A",
+          "guess": "OLID"
+        },
+        {
+          "word": "8A",
+          "guess": "STAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "4D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

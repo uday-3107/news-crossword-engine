@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "first-2026-12-11",
+  "news_date": "2026-12-11",
+  "grid": [
+    "GOTHIC##T",
+    "#####A##H",
+    "PACKERS#U",
+    "E####D##R",
+    "CHAMPIONS",
+    "A##A#A##D",
+    "N##Y#C##A",
+    "S##O####Y",
+    "#MORAY###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GOTHIC",
+      "clue": "What style of darkness does Floating collide with ferocious guitar?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The week’s best new tracks and the act you need to know: Floating’s unholy blast of post-punk death metal",
+        "url": "https://www.theguardian.com/music/2026/dec/11/the-weeks-best-new-tracks-and-the-act-you-need-to-know-floatings-unholy-blast-of-post-punk-death-metal",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CARDIAC",
+      "clue": "What type of rare medical events pose a greater threat than rhabdo?",
+      "topic": "sports",
+      "source": {
+        "title": "Two young US runners’ shock deaths were blamed on ‘rhabdo’ – some physicians say ‘it’s very unlikely’",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/us-runners-deaths-rhabdo-cardiac",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "THURSDAY",
+      "clue": "On which day of the week did Travis Perkins' website first go down?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PACKERS",
+      "clue": "Which NFL franchise shares the same 7-5 record with the Seahawks?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PECANS",
+      "clue": "What 18lb nut snack does Tommy Lee Jones send at Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
+        "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CHAMPIONS",
+      "clue": "Which prestigious European club tournament did Alexia Putellas win?",
+      "topic": "sports",
+      "source": {
+        "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+        "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MAYOR",
+      "clue": "What political office did Andy Burnham hold for Greater Manchester?",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Andy Burnham attended 54 events linked to Manchester City, records show",
+        "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MORAY",
+      "clue": "In which Scottish council area is RAF Lossiemouth located?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+        "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CARDIAC"
+        },
+        {
+          "word": "4A",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PECANS"
+        },
+        {
+          "word": "5A",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "6D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PECANS"
+        },
+        {
+          "word": "4A",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "6D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "1A",
+          "guess": "GOTHIC"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PECANS"
+        },
+        {
+          "word": "6D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "7A",
+          "guess": "MORAY"
+        },
+        {
+          "word": "4A",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "5A",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "2D",
+          "guess": "CARDIAC"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

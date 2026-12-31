@@ -1,0 +1,269 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-22",
+    "grid": [
+      "B##LEVINE",
+      "A####A###",
+      "C##DINERS",
+      "K####D##E",
+      "P#CURATOR",
+      "A####L##V",
+      "CAMBRIDGE",
+      "K####S##R",
+      "#GROOM###"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "BACKPACK",
+        "clue": "Container holding the cycling medals taken on Monday",
+        "topic": "sports",
+        "source": {
+          "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "LEVINE",
+        "clue": "Jonathan who directed the nuanced football movie",
+        "topic": "entertainment",
+        "source": {
+          "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+          "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "VANDALISM",
+        "clue": "Destructive term hurled at plans to shut local cultural spots",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "DINERS",
+        "clue": "Low-cost community eateries proposed by the Green party",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Greens propose UK network of community diners to tackle cost of living and loneliness",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "SERVER",
+        "clue": "Vulnerable computer hardware exploited by a threat actor",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "answer": "CURATOR",
+        "clue": "Groundskeeper role for the MCG trying to avoid a short match",
+        "topic": "sports",
+        "source": {
+          "title": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "CAMBRIDGE",
+        "clue": "University city where the athlete's backpack was stolen",
+        "topic": "sports",
+        "source": {
+          "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "GROOM",
+        "clue": "Future husband whose remote family home hosts a wedding horror",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Full marks from me!’ It’s your top TV of 2026",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BACKPACK"
+          },
+          {
+            "word": "7A",
+            "guess": "CAMBRIDGE"
+          },
+          {
+            "word": "3D",
+            "guess": "VANDALISM"
+          },
+          {
+            "word": "4A",
+            "guess": "DINERS"
+          },
+          {
+            "word": "6A",
+            "guess": "CURATOR"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "LEVINE"
+          },
+          {
+            "word": "3D",
+            "guess": "VANDALISM"
+          },
+          {
+            "word": "4A",
+            "guess": "DINERS"
+          },
+          {
+            "word": "6A",
+            "guess": "CURATOR"
+          },
+          {
+            "word": "7A",
+            "guess": "CAMBRIDGE"
+          },
+          {
+            "word": "8A",
+            "guess": "GROOM"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "VANDALISM"
+          },
+          {
+            "word": "4A",
+            "guess": "DINERS"
+          },
+          {
+            "word": "6A",
+            "guess": "CURATOR"
+          },
+          {
+            "word": "7A",
+            "guess": "CAMBRIDGE"
+          },
+          {
+            "word": "5D",
+            "guess": "SERVER"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline-derived answers, replace direct lifts with clear thematic synonyms to challenge non-topic readers. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path."
+  },
+  "lesson": "Direct headline words let non-topic readers guess easily, while opening-paragraph facts for non-headline clues proved too obscure for outsiders."
+}

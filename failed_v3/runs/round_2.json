@@ -1,0 +1,278 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-18",
+    "grid": [
+      "##BILLS##",
+      "##U###W#M",
+      "##S#CMA#I",
+      "##H#O#N#D",
+      "####L#S#L",
+      "#LEBEDEVA",
+      "####S#A#N",
+      "########D",
+      "#BRADDIES"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "BILLS",
+        "clue": "Buffalo team facing Chicago in a riveting potential Super Bowl preview.",
+        "topic": "sports",
+        "source": {
+          "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "BUSH",
+        "clue": "Kate whose chart-topping longevity record was broken after 53 years.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+          "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "SWANSEA",
+        "clue": "Welsh club managed by Roberto Martínez before his international career.",
+        "topic": "sports",
+        "source": {
+          "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "MIDLANDS",
+        "clue": "Region where undercover investigators found gruelling conditions in logistics warehouses.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "answer": "CMA",
+        "clue": "Competition watchdog that accused dozens of contractors of forming an illegal cartel.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "COLES",
+        "clue": "Supermarket urging customers to finish Christmas grocery shopping early amid stretched supply.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "LEBEDEVA",
+        "clue": "Breakout star of the Guardian's No 1 film who moved to Dubai.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+          "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "BRADDIES",
+        "clue": "Personal end-of-year film awards named after a chief critic.",
+        "topic": "entertainment",
+        "source": {
+          "title": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
+          "url": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
+          "published_date": "2026-12-18"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "BILLS"
+          },
+          {
+            "word": "1D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "2D",
+            "guess": "SWANSEA"
+          },
+          {
+            "word": "4D",
+            "guess": "COLES"
+          },
+          {
+            "word": "6A",
+            "guess": "BRADDIES"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "BILLS"
+          },
+          {
+            "word": "1D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "4D",
+            "guess": "COLES"
+          },
+          {
+            "word": "5A",
+            "guess": "LEBEDEVA"
+          },
+          {
+            "word": "6A",
+            "guess": "BRADDIES"
+          },
+          {
+            "word": "2D",
+            "guess": "SWANSEA"
+          },
+          {
+            "word": "4A",
+            "guess": "CMA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "BILLS"
+          },
+          {
+            "word": "1D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "3D",
+            "guess": "MIDLANDS"
+          },
+          {
+            "word": "4A",
+            "guess": "CMA"
+          },
+          {
+            "word": "4D",
+            "guess": "COLES"
+          },
+          {
+            "word": "6A",
+            "guess": "BRADDIES"
+          },
+          {
+            "word": "2D",
+            "guess": "SWANSEA"
+          },
+          {
+            "word": "5A",
+            "guess": "LEBEDEVA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily.",
+    "lessons": [
+      "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly.",
+    "lessons": [
+      "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly.",
+  "built_on_round": 1
+}

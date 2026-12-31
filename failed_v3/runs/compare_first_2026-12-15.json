@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "first-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "HASSABIS#",
+    "U###C####",
+    "G###C##H#",
+    "HAZLEWOOD",
+    "E###N##L#",
+    "S#L#TRUMP",
+    "##Y#U##E#",
+    "##O#R##S#",
+    "JANSEN###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "HASSABIS",
+      "clue": "Google DeepMind chief who urged No 10 to expand AI in defence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "HUGHES",
+      "clue": "Emmy-nominated documentarian helming a series on Johnny Depp.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ACCENTURE",
+      "clue": "Outsourcer demanded to create a recovery plan after missing NHS targets.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
+        "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "HOLMES",
+      "clue": "Disgraced Theranos founder at the center of a box office hit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "HAZLEWOOD",
+      "clue": "Australian fast bowler ruled out of the Adelaide Test with soreness.",
+      "topic": "sports",
+      "source": {
+        "title": "Hazlewood joins Cummins on sidelines for Adelaide Test with Steve Smith to assume Australia captaincy",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "LYON",
+      "clue": "Missing Australian spinner whose absence will be felt in Adelaide.",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon’s absence leaves a big gap as Australia prepare for second Test in Adelaide | Geoff Lemon",
+        "url": "https://www.theguardian.com/sport/blog/2026/dec/15/nathan-lyons-absence-leaves-a-big-gap-as-australia-prepare-for-second-test-in-adelaide",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "US leader whom critics claimed a British politician was pandering to.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JANSEN",
+      "clue": "South African all-rounder preparing for a revenge act against England.",
+      "topic": "sports",
+      "source": {
+        "title": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England | Taha Hashim",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/marco-jansen-wiaan-south-africa-all-rounders-england-cricket",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4A",
+          "guess": "HAZLEWOOD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HUGHES"
+        },
+        {
+          "word": "2D",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "4A",
+          "guess": "HAZLEWOOD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HASSABIS"
+        },
+        {
+          "word": "2D",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4A",
+          "guess": "HAZLEWOOD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

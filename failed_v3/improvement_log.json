@@ -1,0 +1,211 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-17",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "distance_from_target": 1,
+    "lesson": "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily.",
+    "next_built_on_round": 1,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3
+        },
+        "to": {
+          "sports": 2,
+          "entertainment": 3,
+          "current_affairs": 3
+        }
+      },
+      "headline_answers": {
+        "from": 4,
+        "to": 5
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily."
+      },
+      "lessons": {
+        "from": null,
+        "to": [
+          "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily."
+        ]
+      },
+      "base_guidance": {
+        "from": null,
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-18",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "distance_from_target": 3,
+    "lesson": "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly.",
+    "next_built_on_round": 1,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 2,
+          "entertainment": 3,
+          "current_affairs": 3
+        },
+        "to": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        }
+      },
+      "headline_answers": {
+        "from": 5,
+        "to": 3
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly."
+      },
+      "lessons": {
+        "from": [
+          "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily."
+        ],
+        "to": [
+          "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly."
+        ]
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-21",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 8,
+    "lesson": "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines.",
+    "next_built_on_round": 1,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        },
+        "to": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4
+        }
+      },
+      "headline_answers": {
+        "from": 3,
+        "to": 5
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines."
+      },
+      "lessons": {
+        "from": [
+          "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly."
+        ],
+        "to": [
+          "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines."
+        ]
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-22",
+    "solved": {
+      "sports_fan": 0,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 5
+    },
+    "distance_from_target": 7,
+    "lesson": "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+    "next_built_on_round": 1,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4
+        },
+        "to": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        }
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them."
+      },
+      "lessons": {
+        "from": [
+          "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines."
+        ],
+        "to": [
+          "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them."
+        ]
+      }
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-23",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "distance_from_target": 1,
+    "lesson": "Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge.",
+    "next_built_on_round": 5,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        },
+        "to": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        }
+      },
+      "headline_answers": {
+        "from": 5,
+        "to": 4
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them. Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge."
+      },
+      "lessons": {
+        "from": [
+          "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them."
+        ],
+        "to": [
+          "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+          "Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge."
+        ]
+      }
+    }
+  }
+]

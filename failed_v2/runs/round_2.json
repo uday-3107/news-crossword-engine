@@ -1,0 +1,275 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-18",
+    "grid": [
+      "NAB#B####",
+      "##REAPING",
+      "CMA#L###A",
+      "##D#D###R",
+      "CUSHING#B",
+      "##H#N###A",
+      "GUANGDONG",
+      "##W#####E",
+      "#########"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "NAB",
+        "clue": "Bank clarifying that its online banking issue was unrelated to cyber-attacks.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "BRADSHAW",
+        "clue": "Peter offering his personal film awards known as the Braddies.",
+        "topic": "entertainment",
+        "source": {
+          "title": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
+          "url": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "BALDING",
+        "clue": "Andrew who won the Flat trainers' championship at Kingsclere stables.",
+        "topic": "sports",
+        "source": {
+          "title": "Trainers’ title winner Andrew Balding: ‘I’ve got a bit to go before I’m worthy of Desert Island Discs’",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/andrew-balding-trainer-horse-racing-interview",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "answer": "REAPING",
+        "clue": "Part of the subtitle for The Hunger Games movie occupying a lone screen.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+          "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "GARBAGE",
+        "clue": "Cans that a good neighbor like the USMNT coach wouldn't rattle at night.",
+        "topic": "sports",
+        "source": {
+          "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "CMA",
+        "clue": "Competition watchdog that provisionally found 13 contractors formed an illegal cartel.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "CUSHING",
+        "clue": "Nick appointed as the head coach of Arsenal Women.",
+        "topic": "sports",
+        "source": {
+          "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+          "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "GUANGDONG",
+        "clue": "Logistics group running a massive warehouse facility in the UK.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
+          "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+          "published_date": "2026-12-18"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "BRADSHAW"
+          },
+          {
+            "word": "3D",
+            "guess": "BALDING"
+          },
+          {
+            "word": "5D",
+            "guess": "GARBAGE"
+          },
+          {
+            "word": "7A",
+            "guess": "CUSHING"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "BRADSHAW"
+          },
+          {
+            "word": "3D",
+            "guess": "BALDING"
+          },
+          {
+            "word": "4A",
+            "guess": "REAPING"
+          },
+          {
+            "word": "6A",
+            "guess": "CMA"
+          },
+          {
+            "word": "7A",
+            "guess": "CUSHING"
+          },
+          {
+            "word": "5D",
+            "guess": "GARBAGE"
+          },
+          {
+            "word": "1A",
+            "guess": "HSB"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "NAB"
+          },
+          {
+            "word": "2D",
+            "guess": "BRADSHAW"
+          },
+          {
+            "word": "3D",
+            "guess": "BALDING"
+          },
+          {
+            "word": "6A",
+            "guess": "CMA"
+          },
+          {
+            "word": "7A",
+            "guess": "CUSHING"
+          },
+          {
+            "word": "8A",
+            "guess": "GUANGDONG"
+          },
+          {
+            "word": "4A",
+            "guess": "READING"
+          },
+          {
+            "word": "5D",
+            "guess": "GARBAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer.",
+  "built_on_round": 2
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "first-2026-12-29",
+  "news_date": "2026-12-29",
+  "grid": [
+    "FIFA####D",
+    "##R#####O",
+    "CHARLESON",
+    "R#N#E###A",
+    "I#CUBA##L",
+    "C#E#R###D",
+    "K###O####",
+    "ELSINORE#",
+    "T########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FIFA",
+      "clue": "World Cup return to North America was dogged by allegations of corruption in this body",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "FRANCE",
+      "clue": "European nation whose stance on the strikes was tougher than the UK's",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "DONALD",
+      "clue": "US president whose actions Downing Street stopped short of denouncing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHARLESON",
+      "clue": "Chariots of Fire star who portrayed a dying actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "CRICKET",
+      "clue": "Australian summer sport under the blowtorch for its heat policies",
+      "topic": "sports",
+      "source": {
+        "title": "Play allowed to continue despite temperatures soaring above 40C at MCG ",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "LEBRON",
+      "clue": "Multimillionaire celebrity athlete James",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CUBA",
+      "clue": "Caribbean nation targeted by controversial US strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ELSINORE",
+      "clue": "Play's setting whose name inspired a pun about lies",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "4D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "6A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CHARLESON"
+        },
+        {
+          "word": "6A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "4D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "2D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "2D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

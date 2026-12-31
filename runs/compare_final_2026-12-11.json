@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-11",
+  "news_date": "2026-12-11",
+  "grid": [
+    "####P####",
+    "###PARKER",
+    "####C###U",
+    "####K###G",
+    "AUSTEN##B",
+    "L###R#R#Y",
+    "DOOMSDAY#",
+    "I#####M##",
+    "#WICKES##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PACKERS",
+      "clue": "Which NFL playoff wildcard hopeful shares a 7-5 record with the Seahawks and Rams?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PARKER",
+      "clue": "Which late saxophonist and bandleader famously played with James Brown?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maceo Parker obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/11/maceo-parker-obituary",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RUGBY",
+      "clue": "Which sport faced a collapsed legal case involving 530 claimants with brain injuries?",
+      "topic": "sports",
+      "source": {
+        "title": "‘There’s no help for us’: safety the priority for 530 claimants in wake of brain injury case collapse",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-player-welfare-brain-injury-case-collapse",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AUSTEN",
+      "clue": "Which classic author was cited alongside Dickens and Doyle in letters about British culture?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dancing round the subject of a maypole | Brief letters",
+        "url": "https://www.theguardian.com/music/commentisfree/2026/dec/11/dancing-round-the-subject-of-a-maypole",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "ALDI",
+      "clue": "Which supermarket claimed to sell the UK's cheapest Christmas dinner for £8.25?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+        "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "RAMS",
+      "clue": "Which LA team attempts an away win against the 49ers in the Bay Area?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DOOMSDAY",
+      "clue": "Which upcoming Marvel film prompted an appeal from directors to avoid spoilers?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "WICKES",
+      "clue": "Which DIY retailer's website was shut down in an apparent cyber-attack alongside B&Q?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "3D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "WICKES"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "4A",
+          "guess": "AUSTEN"
+        },
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "WICKES"
+        },
+        {
+          "word": "2A",
+          "guess": "PARKER"
+        },
+        {
+          "word": "1D",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "3D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "4D",
+          "guess": "ALDI"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "WICKES"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

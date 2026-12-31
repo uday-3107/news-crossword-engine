@@ -1,0 +1,269 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-23",
+    "grid": [
+      "##ARENA#F",
+      "#S####I#O",
+      "#E#M##D#R",
+      "#L#ADVERT",
+      "#E#N####U",
+      "#CHAMPION",
+      "#T#G####E",
+      "POVERTY#S",
+      "#R#R#####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "ARENA",
+        "clue": "Circular fighting space replacing the traditional linear duel setup.",
+        "topic": "entertainment",
+        "source": {
+          "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "AIDE",
+        "clue": "Political assistant who faced criminal sentencing for parliamentary fraud.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "FORTUNES",
+        "clue": "Political prospects and luck that the Reform leader allegedly tried to revive.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "answer": "SELECTOR",
+        "clue": "Panel member who made big decisions regarding the squad's spin attack.",
+        "topic": "sports",
+        "source": {
+          "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "answer": "MANAGER",
+        "clue": "Head coaching role assumed by Gennaro Gattuso at Lazio in August.",
+        "topic": "sports",
+        "source": {
+          "title": " ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+          "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "answer": "ADVERT",
+        "clue": "Festive television commercial produced by a right-wing British party.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "CHAMPION",
+        "clue": "Title held three times by the PDC tournament veteran.",
+        "topic": "sports",
+        "source": {
+          "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "POVERTY",
+        "clue": "Widespread destitution characterizing the film's harsh rural setting.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+          "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "AIDE"
+          },
+          {
+            "word": "3D",
+            "guess": "FORTUNES"
+          },
+          {
+            "word": "6A",
+            "guess": "ADVERT"
+          },
+          {
+            "word": "7A",
+            "guess": "CHAMPION"
+          },
+          {
+            "word": "5D",
+            "guess": "MANAGER"
+          },
+          {
+            "word": "8A",
+            "guess": "POVERTY"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "AIDE"
+          },
+          {
+            "word": "3D",
+            "guess": "FORTUNES"
+          },
+          {
+            "word": "8A",
+            "guess": "POVERTY"
+          },
+          {
+            "word": "1A",
+            "guess": "ARENA"
+          },
+          {
+            "word": "6A",
+            "guess": "ADVERT"
+          },
+          {
+            "word": "5D",
+            "guess": "MANAGER"
+          },
+          {
+            "word": "4D",
+            "guess": "SELECTOR"
+          },
+          {
+            "word": "7A",
+            "guess": "CHAMPION"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "FORTUNES"
+          },
+          {
+            "word": "6A",
+            "guess": "ADVERT"
+          },
+          {
+            "word": "2D",
+            "guess": "AIDE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 3
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline-derived answers, replace direct lifts with clear thematic synonyms to challenge non-topic readers. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, disguise direct keyword lifts with clever thematic wordplay to challenge non-topic readers. For non-headline answers, anchor clues strictly in prominent opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path."
+  },
+  "lesson": "Headline-derived clues proved too transparent for outsiders, while non-headline clues often lacked sufficient opening-paragraph context for non-topic players."
+}

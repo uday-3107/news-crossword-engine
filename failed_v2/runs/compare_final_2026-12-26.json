@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-26",
+  "news_date": "2026-12-26",
+  "grid": [
+    "GRUEV###B",
+    "L#####J#U",
+    "ARBELOA#R",
+    "S##D##M#M",
+    "N##U##B#E",
+    "E#PARSONS",
+    "R##R##R#T",
+    "###D##E#E",
+    "COLOGNE#R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GRUEV",
+      "clue": "Leeds player whose unfortunate comedy own goal gifted Aston Villa the lead.",
+      "topic": "sports",
+      "source": {
+        "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GLASNER",
+      "clue": "Manager whose Nottingham Forest side face Manchester United.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino ",
+        "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BURMESTER",
+      "clue": "Lord mayor who called the halting of car production shattering for his city.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "JAMBOREE",
+      "clue": "Super Mario family videogame featured in a home entertainment guide.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ARBELOA",
+      "clue": "Fulham manager left without a win in nine matches after a heavy defeat.",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+        "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "EDUARDO",
+      "clue": "Columnist asking why more businesses are not embracing artificial intelligence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "PARSONS",
+      "clue": "Youngest director ever to top the US box office with a horror hit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COLOGNE",
+      "clue": "German city facing the closure of Ford's century-old vehicle production plant.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASNER"
+        },
+        {
+          "word": "4A",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "7A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5D",
+          "guess": "EDUARDO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "6A",
+          "guess": "PARSONS"
+        },
+        {
+          "word": "7A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5D",
+          "guess": "EDUARDO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "2D",
+          "guess": "BURMESTER"
+        },
+        {
+          "word": "7A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5D",
+          "guess": "EDUARDO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

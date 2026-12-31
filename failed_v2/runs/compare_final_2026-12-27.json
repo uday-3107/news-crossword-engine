@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-27",
+  "news_date": "2026-12-27",
+  "grid": [
+    "S########",
+    "L#######M",
+    "A#D#R#MRI",
+    "DURGA#A#N",
+    "E#A#B#C#O",
+    "##Y#A#B#G",
+    "##T#D#O#U",
+    "#VODAFONE",
+    "##N###K##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SLADE",
+      "clue": "This Exeter player kicked a late penalty on his 200th Prem appearance against Saracens.",
+      "topic": "sports",
+      "source": {
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MINOGUE",
+      "clue": "Kylie was the first single artist Jodie Whittaker ever bought from Our Price in Huddersfield.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "DRAYTON",
+      "clue": "Beau Greaves won 4-2 against this player to make history at the PDC World Darts Championship.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "RABADA",
+      "clue": "Kagiso witnessed the commotion in the South African dressing room after Aiden Markram flung his bat.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "MRI",
+      "clue": "This software company provided footfall measurement data showing Boxing Day shopper numbers were down in the UK.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "MACBOOK",
+      "clue": "Apple surprised consumers with the Neo model of this budget-friendly laptop upending the market in 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DURGA",
+      "clue": "Women dressed as this Hindu goddess appeared in a scene cut from the Bollywood blockbuster King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "VODAFONE",
+      "clue": "This FTSE 100 telecoms giant suffered a cyber-attack on 22 December affecting customer records.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SLADE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAYTON"
+        },
+        {
+          "word": "4D",
+          "guess": "RABADA"
+        },
+        {
+          "word": "5D",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "7A",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SLADE"
+        },
+        {
+          "word": "2D",
+          "guess": "MINOGUE"
+        },
+        {
+          "word": "5D",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "6A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "7A",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SLADE"
+        },
+        {
+          "word": "5A",
+          "guess": "MRI"
+        },
+        {
+          "word": "5D",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "7A",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "2D",
+          "guess": "MINOGUE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

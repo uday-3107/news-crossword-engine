@@ -1,0 +1,193 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-17",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "distance_from_target": 2,
+    "lesson": "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+    "next_built_on_round": 1,
+    "changes": {
+      "headline_answers": {
+        "from": 4,
+        "to": 3
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+      },
+      "lessons": {
+        "from": null,
+        "to": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+        ]
+      },
+      "base_guidance": {
+        "from": null,
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-18",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "distance_from_target": 2,
+    "lesson": "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer.",
+    "next_built_on_round": 2,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3
+        },
+        "to": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        }
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer."
+      },
+      "lessons": {
+        "from": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+        ],
+        "to": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer."
+        ]
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-21",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "distance_from_target": 3,
+    "lesson": "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers.",
+    "next_built_on_round": 2,
+    "changes": {
+      "headline_answers": {
+        "from": 3,
+        "to": 2
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers."
+      },
+      "lessons": {
+        "from": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer."
+        ],
+        "to": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers."
+        ]
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-22",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 2
+    },
+    "distance_from_target": 5,
+    "lesson": "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them.",
+    "next_built_on_round": 2,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        },
+        "to": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4
+        }
+      },
+      "headline_answers": {
+        "from": 2,
+        "to": 4
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them."
+      },
+      "lessons": {
+        "from": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers."
+        ],
+        "to": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them."
+        ]
+      }
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-23",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "distance_from_target": 4,
+    "lesson": "Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence.",
+    "next_built_on_round": 2,
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4
+        },
+        "to": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2
+        }
+      },
+      "headline_answers": {
+        "from": 4,
+        "to": 3
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them.",
+        "to": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence."
+      },
+      "lessons": {
+        "from": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them."
+        ],
+        "to": [
+          "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+          "Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence."
+        ]
+      }
+    }
+  }
+]

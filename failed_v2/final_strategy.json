@@ -1,0 +1,13 @@
+{
+  "topic_mix": {
+    "sports": 3,
+    "entertainment": 2,
+    "current_affairs": 3
+  },
+  "headline_answers": 3,
+  "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+  "lessons": [
+    "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+  ],
+  "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+}

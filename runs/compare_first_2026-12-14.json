@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "first-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "PATTINSON",
+    "##H###H##",
+    "P#R###E##",
+    "A#ARCULUS",
+    "L#N#A#D##",
+    "ANDERSON#",
+    "C#U#B#N##",
+    "E#I#O####",
+    "#KLINGE##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PATTINSON",
+      "clue": "Which actor faced public debate over whether his lack of misogyny disqualifies him from playing 007?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond? | Stuart Heritage",
+        "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "THRANDUIL",
+      "clue": "Which elven king is played by Lee Pace in the upcoming Middle-earth movie?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth ",
+        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SHELDON",
+      "clue": "Which general secretary of the Civil Service Union campaigned to overturn the GCHQ union ban?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "John Sheldon obituary",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/john-sheldon-obituary",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PALACE",
+      "clue": "At which iconic London venue did Michael Smith produce his superb Monday night display?",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ARCULUS",
+      "clue": "What is the codename of the operation set up for homeland defense against Russian threats?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK prepares new war plan in event of Russian attack",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "CARBON",
+      "clue": "What greenhouse gas must be captured and stored underground to offset drilling operations?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ANDERSON",
+      "clue": "Against whom did Michael Smith set up a second-round PDC worlds clash?",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KLINGE",
+      "clue": "Which player suffered a 3-0 demolition against a resurgent Michael Smith?",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "4D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "7A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "8A",
+          "guess": "KLINGE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "2D",
+          "guess": "THRANDUIL"
+        },
+        {
+          "word": "7A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6D",
+          "guess": "CARBON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "3D",
+          "guess": "SHELDON"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCULUS"
+        },
+        {
+          "word": "6D",
+          "guess": "CARBON"
+        },
+        {
+          "word": "7A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "2D",
+          "guess": "THRANDUIL"
+        },
+        {
+          "word": "4D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

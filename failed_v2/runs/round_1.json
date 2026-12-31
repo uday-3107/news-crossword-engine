@@ -1,0 +1,274 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-17",
+    "grid": [
+      "####PAGE#",
+      "##C#A#U#B",
+      "N#H#L#A#U",
+      "O#A#LORDS",
+      "R#R#I#D#H",
+      "T#L#S#I##",
+      "J#E#T#A##",
+      "EPSTEIN##",
+      "####R####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 5,
+        "answer": "PAGE",
+        "clue": "Celebrated 1950s model whose licensed image appears alongside Clark Gable.",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "PALLISTER",
+        "clue": "Australian swimmer who won 12 major championship gold medals this year.",
+        "topic": "sports",
+        "source": {
+          "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "GUARDIAN",
+        "clue": "Media outlet that first revealed the ECB financial control proposals in May.",
+        "topic": "sports",
+        "source": {
+          "title": "English cricket brings in financial controls to stop counties relying on Lord’s handouts",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "answer": "CHARLES",
+        "clue": "King facing a showdown with the prime minister over upper chamber abolition plans.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Andy Burnham promises to replace House of Lords with senate by 2030",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "BUSH",
+        "clue": "US president caught on the hop by forces' strikes on Iraq in February 2001.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "NORTJE",
+        "clue": "Bowler who claimed six wickets with a fiery high-pace barrage for South Africa.",
+        "topic": "sports",
+        "source": {
+          "title": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/headline",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 5,
+        "answer": "LORDS",
+        "clue": "House of Parliament that the prime minister pledged to replace with a senate by 2030.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Andy Burnham promises to replace House of Lords with senate by 2030",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "EPSTEIN",
+        "clue": "Figure linked to the transparency files bill stalled by the US president.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
+          "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+          "published_date": "2026-12-17"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "PALLISTER"
+          },
+          {
+            "word": "2D",
+            "guess": "GUARDIAN"
+          },
+          {
+            "word": "4D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "5D",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "6A",
+            "guess": "LORDS"
+          },
+          {
+            "word": "7A",
+            "guess": "EPSTEIN"
+          },
+          {
+            "word": "3D",
+            "guess": "CHARLES"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "PAGE"
+          },
+          {
+            "word": "4D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "5D",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "6A",
+            "guess": "LORDS"
+          },
+          {
+            "word": "7A",
+            "guess": "EPSTEIN"
+          },
+          {
+            "word": "1D",
+            "guess": "PALLISTER"
+          },
+          {
+            "word": "2D",
+            "guess": "GUARDIAN"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "CHARLES"
+          },
+          {
+            "word": "4D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "5D",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "6A",
+            "guess": "LORDS"
+          },
+          {
+            "word": "7A",
+            "guess": "EPSTEIN"
+          },
+          {
+            "word": "1D",
+            "guess": "PALLISTER"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+  "built_on_round": 1
+}

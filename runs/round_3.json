@@ -1,0 +1,270 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-21",
+    "grid": [
+      "#####H###",
+      "###PEOPLE",
+      "H##H#S#O#",
+      "E#COMPANY",
+      "A##N#I#D#",
+      "ROBERT#O#",
+      "T####A#N#",
+      "##RIZLA##",
+      "#########"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "HOSPITAL",
+        "clue": "Facility where a linebacker recovered from a serious neck injury.",
+        "topic": "sports",
+        "source": {
+          "title": "Lions’ Jack Campbell out of hospital and ‘making progress’ weeks after serious neck injury",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 4,
+        "answer": "PEOPLE",
+        "clue": "Subjects of a study who are pessimistic about their financial future.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "PHONE",
+        "clue": "Type of game that inspired a series of animated movies.",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
+          "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "LONDON",
+        "clue": "City where an April track milestone mirrored a famous sub-four-minute record.",
+        "topic": "sports",
+        "source": {
+          "title": "My sporting moment of the year took place on the streets of London | Sean Ingle",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "HEART",
+        "clue": "Physical organ described as fearless in a tribute statement.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+          "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "COMPANY",
+        "clue": "Business entity currently receiving hostile takeover proposals.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "ROBERT",
+        "clue": "Character played by a veteran actor in a Spielberg classic.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+          "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "RIZLA",
+        "clue": "Brand of rolling papers owned by the targeted tobacco firm.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+          "published_date": "2026-12-21"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HOSPITAL"
+          },
+          {
+            "word": "2D",
+            "guess": "PHONE"
+          },
+          {
+            "word": "3D",
+            "guess": "LONDON"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "PHONE"
+          },
+          {
+            "word": "4D",
+            "guess": "HEART"
+          },
+          {
+            "word": "1D",
+            "guess": "HOSPITAL"
+          },
+          {
+            "word": "6A",
+            "guess": "ROBERT"
+          },
+          {
+            "word": "2A",
+            "guess": "PROLES"
+          },
+          {
+            "word": "5A",
+            "guess": "COMPANY"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HOSPITAL"
+          },
+          {
+            "word": "7A",
+            "guess": "RIZLA"
+          },
+          {
+            "word": "2D",
+            "guess": "PHONE"
+          },
+          {
+            "word": "2A",
+            "guess": "PEOPLE"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for obscure proper nouns contain clearer contextual hints from the full article so headline readers can still solve them.",
+    "lessons": [
+      "Ensure non-headline clues for obscure proper nouns contain clearer contextual hints from the full article so headline readers can still solve them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-topic readers seeing only headlines, ensure clues rely more on headline keywords rather than hidden details inside full articles.",
+    "lessons": [
+      "For non-topic readers seeing only headlines, ensure clues rely more on headline keywords rather than hidden details inside full articles."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For non-topic readers seeing only headlines, ensure clues rely more on headline keywords rather than hidden details inside full articles.",
+  "built_on_round": 1
+}

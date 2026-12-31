@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "first-2026-12-27",
+  "news_date": "2026-12-27",
+  "grid": [
+    "H########",
+    "A#######S",
+    "REEVES##K",
+    "I#####F#E",
+    "NEO###A#N",
+    "G###N#R#E",
+    "TIELEMANS",
+    "O###O#G##",
+    "N#DUNNE##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "HARINGTON",
+      "clue": "Which actor starred as heroic Sydney Carton in a Dickens adaptation?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SKENES",
+      "clue": "Which Pittsburgh Pirates star pitcher proposed to Livvy Dunne on a New York rooftop?",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "REEVES",
+      "clue": "Which chancellor unleashed a surge of public investment in her first budget?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "FARAGE",
+      "clue": "Which senior Reform UK figure promoted petitions that drew a data watchdog complaint?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+        "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "NEO",
+      "clue": "Which budget-friendly Apple laptop model made waves in 2026 using an iPhone chip?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "NEON",
+      "clue": "Which distributor steered the Afghan-set animation Flee to three Oscar nominations?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TIELEMANS",
+      "clue": "Which Belgian midfielder also scored in Manchester United's 2-0 win over Nottingham Forest?",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DUNNE",
+      "clue": "Which former LSU gymnast announced her engagement to an MLB star?",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "7A",
+          "guess": "TIELEMANS"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "5A",
+          "guess": "NEO"
+        },
+        {
+          "word": "6D",
+          "guess": "NEON"
+        },
+        {
+          "word": "7A",
+          "guess": "TIELEMANS"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "3A",
+          "guess": "REEVES"
+        },
+        {
+          "word": "4D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "5A",
+          "guess": "NEO"
+        },
+        {
+          "word": "7A",
+          "guess": "TIELEMANS"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

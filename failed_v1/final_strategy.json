@@ -1,0 +1,9 @@
+{
+  "topic_mix": {
+    "sports": 3,
+    "entertainment": 2,
+    "current_affairs": 3
+  },
+  "headline_answers": 5,
+  "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+}

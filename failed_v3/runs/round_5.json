@@ -1,0 +1,279 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-23",
+    "grid": [
+      "##S#R####",
+      "##C#A###E",
+      "##A#H#H#A",
+      "CORDUROYS",
+      "#I##L#T#T",
+      "#L####E#W",
+      "##P###L#O",
+      "FRANCISCO",
+      "##N#####D"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "SCAR",
+        "clue": "What distinctive facial mark is the athlete glad to have?",
+        "topic": "sports",
+        "source": {
+          "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "RAHUL",
+        "clue": "Which batsman scored 458 runs at an average of 76?",
+        "topic": "sports",
+        "source": {
+          "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "EASTWOOD",
+        "clue": "Which legendary Hollywood actor and director died aged 96?",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Overnight stardom can be harmful to your mental health’: Clint Eastwood – a life in quotes",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-life-in-quotes",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "HOTELS",
+        "clue": "What type of accommodation was involved in the £6,000 fraud?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "CORDUROYS",
+        "clue": "What yellow trousers feature in the party's festive ad?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 2,
+        "answer": "OIL",
+        "clue": "What hot substance did the athlete accidentally tip over himself?",
+        "topic": "sports",
+        "source": {
+          "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 7,
+        "col": 3,
+        "answer": "PAN",
+        "clue": "What cooking utensil caused the athlete's childhood accident?",
+        "topic": "sports",
+        "source": {
+          "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "FRANCISCO",
+        "clue": "In which California city was the legendary actor born in 1930?",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Overnight stardom can be harmful to your mental health’: Clint Eastwood – a life in quotes",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-life-in-quotes",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SCAR"
+          },
+          {
+            "word": "2D",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "3D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "4D",
+            "guess": "HOTELS"
+          },
+          {
+            "word": "5A",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "6D",
+            "guess": "OIL"
+          },
+          {
+            "word": "7D",
+            "guess": "PAN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SCAR"
+          },
+          {
+            "word": "3D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "4D",
+            "guess": "HOTELS"
+          },
+          {
+            "word": "5A",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "8A",
+            "guess": "FRANCISCO"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SCAR"
+          },
+          {
+            "word": "3D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "4D",
+            "guess": "HOTELS"
+          },
+          {
+            "word": "5A",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "2D",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+    "lessons": [
+      "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them. Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge.",
+    "lessons": [
+      "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+      "Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Ensure non-headline clues reference explicit words in the headline rather than requiring deep article knowledge.",
+  "built_on_round": 5
+}

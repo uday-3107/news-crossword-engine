@@ -1,0 +1,274 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-17",
+    "grid": [
+      "####C####",
+      "BURNHAM#P",
+      "O#I#A#E#R",
+      "X#CAREY#E",
+      "A#H#L#E#S",
+      "L#M#E#R#C",
+      "L#O#S#S#O",
+      "##N#####T",
+      "##DUCKETT"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "CHARLES",
+        "clue": "Which British royal monarch faced a potential showdown over Senate plans?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Andy Burnham promises to replace House of Lords with senate by 2030",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "BURNHAM",
+        "clue": "Which prime minister promised free bus travel for teenagers in a 10-year plan?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "BOXALL",
+        "clue": "Which swimming coach welcomed Lani Pallister into his squad?",
+        "topic": "sports",
+        "source": {
+          "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "answer": "RICHMOND",
+        "clue": "Which council approved extra concerts at Allianz Stadium?",
+        "topic": "sports",
+        "source": {
+          "title": "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 7,
+        "answer": "MEYERS",
+        "clue": "Which late-night host mocked Donald Trump's performance at the G20 summit?",
+        "topic": "entertainment",
+        "source": {
+          "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
+          "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "PRESCOTT",
+        "clue": "Which former deputy prime minister was given emergency powers to authorise nuclear strikes?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "CAREY",
+        "clue": "Which famous singer sampled the proto-techno trio Yellow Magic Orchestra?",
+        "topic": "entertainment",
+        "source": {
+          "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
+          "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "DUCKETT",
+        "clue": "Which England cricket opener provided a bright start before wickets fell?",
+        "topic": "sports",
+        "source": {
+          "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets | Andy Bull",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
+          "published_date": "2026-12-17"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "2D",
+            "guess": "BOXALL"
+          },
+          {
+            "word": "3D",
+            "guess": "RICHMOND"
+          },
+          {
+            "word": "4D",
+            "guess": "MEYERS"
+          },
+          {
+            "word": "5D",
+            "guess": "PRESCOTT"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4D",
+            "guess": "MEYERS"
+          },
+          {
+            "word": "5D",
+            "guess": "PRESCOTT"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CHARLES"
+          },
+          {
+            "word": "2A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4D",
+            "guess": "MEYERS"
+          },
+          {
+            "word": "5D",
+            "guess": "PRESCOTT"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily.",
+    "lessons": [
+      "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Make clues derived from full articles more specific by including unique contextual details so non-topic readers cannot guess them easily.",
+  "built_on_round": 1
+}

@@ -1,0 +1,257 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-21",
+    "grid": [
+      "DEMOCRACY",
+      "##O######",
+      "##R######",
+      "##NUMBERS",
+      "##I#####T",
+      "LONDON##U",
+      "E#G#####D",
+      "A####BODY",
+      "DRAMA####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "DEMOCRACY",
+        "clue": "Political system put at risk by a lack of financial optimism",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "MORNING",
+        "clue": "Extraordinary time of day in April when track history was equaled",
+        "topic": "sports",
+        "source": {
+          "title": "My sporting moment of the year took place on the streets of London | Sean Ingle",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "NUMBERS",
+        "clue": "Famous five digits representing a legendary barrier in athletics",
+        "topic": "sports",
+        "source": {
+          "title": "My sporting moment of the year took place on the streets of London | Sean Ingle",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "answer": "STUDY",
+        "clue": "Oxford research project highlighting risks to government stability",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "LONDON",
+        "clue": "Capital streets witnessing a modern sub-four-minute mile equivalent",
+        "topic": "sports",
+        "source": {
+          "title": "My sporting moment of the year took place on the streets of London | Sean Ingle",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 6,
+        "col": 1,
+        "answer": "LEAD",
+        "clue": "Starring role that turned an obscure actor into a bona fide star",
+        "topic": "entertainment",
+        "source": {
+          "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+          "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 8,
+        "col": 6,
+        "answer": "BODY",
+        "clue": "Physical vessel not naturally meant to produce extreme cinematic shrieks",
+        "topic": "entertainment",
+        "source": {
+          "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+          "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "DRAMA",
+        "clue": "Blackly comic film genre directed by Curry Barker",
+        "topic": "entertainment",
+        "source": {
+          "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+          "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+          "published_date": "2026-12-21"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "DEMOCRACY"
+          },
+          {
+            "word": "5A",
+            "guess": "LONDON"
+          },
+          {
+            "word": "2D",
+            "guess": "MORNING"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "DEMOCRACY"
+          },
+          {
+            "word": "6A",
+            "guess": "BODY"
+          },
+          {
+            "word": "5A",
+            "guess": "LONDON"
+          },
+          {
+            "word": "4D",
+            "guess": "STUDY"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "DEMOCRACY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 1
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+  },
+  "lesson": "Overly obscure trivia and non-headline clues failed because they lacked clear contextual links, preventing non-topic readers from deducing answers."
+}

@@ -1,0 +1,269 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-17",
+    "grid": [
+      "######M##",
+      "##MOTHER#",
+      "####R#M##",
+      "##SEASON#",
+      "####V####",
+      "##D#E###B",
+      "#PUBLIC#O",
+      "##N#####N",
+      "##ENGLAND"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "MEMO",
+        "clue": "A top secret written communication.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "answer": "MOTHER",
+        "clue": "Janelle, who phoned the talent spotter.",
+        "topic": "sports",
+        "source": {
+          "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "TRAVEL",
+        "clue": "Service that will be free for teenagers.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "SEASON",
+        "clue": "It has been an almost perfect one for Pallister.",
+        "topic": "sports",
+        "source": {
+          "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 6,
+        "col": 3,
+        "answer": "DUNE",
+        "clue": "Villeneuve's current sci-fi cinematic project.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+          "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 9,
+        "answer": "BOND",
+        "clue": "Iconic spy role for Robert Pattinson.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+          "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "PUBLIC",
+        "clue": "Control of buses will be this, not private.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "ENGLAND",
+        "clue": "Nation where the RFU operates.",
+        "topic": "sports",
+        "source": {
+          "title": "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+          "published_date": "2026-12-17"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "SEASON"
+          },
+          {
+            "word": "6D",
+            "guess": "BOND"
+          },
+          {
+            "word": "7A",
+            "guess": "PUBLIC"
+          },
+          {
+            "word": "8A",
+            "guess": "ENGLAND"
+          },
+          {
+            "word": "3D",
+            "guess": "TRAVEL"
+          },
+          {
+            "word": "5D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "TRAVEL"
+          },
+          {
+            "word": "4A",
+            "guess": "SEASON"
+          },
+          {
+            "word": "5D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "6D",
+            "guess": "BOND"
+          },
+          {
+            "word": "7A",
+            "guess": "PUBLIC"
+          },
+          {
+            "word": "8A",
+            "guess": "ENGLAND"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "MEMO"
+          },
+          {
+            "word": "3D",
+            "guess": "TRAVEL"
+          },
+          {
+            "word": "4A",
+            "guess": "SEASON"
+          },
+          {
+            "word": "6D",
+            "guess": "BOND"
+          },
+          {
+            "word": "7A",
+            "guess": "PUBLIC"
+          },
+          {
+            "word": "8A",
+            "guess": "ENGLAND"
+          },
+          {
+            "word": "5D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Draft lively clues under 14 words balancing accessibility and difficulty. For answers in the headline, use partial wordplay or synonyms rather than direct lifts to challenge non-topic readers. For answers outside the headline, anchor clues in widely known contextual details from the article's opening paragraph rather than deep trivia, ensuring topic fans can solve them while giving casual headline readers a fair deduction path."
+  },
+  "lesson": "Headline-derived clues were too transparent for non-topic players, while knowledge-based clues relying on full-article details were too obscure."
+}

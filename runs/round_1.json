@@ -1,0 +1,274 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-17",
+    "grid": [
+      "##B###L##",
+      "#NORTJE##",
+      "V#X###I##",
+      "E#A#B#P##",
+      "R#L#U#Z##",
+      "GOLDSMITH",
+      "A###H#G#O",
+      "R#######P",
+      "A####PAGE"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "BOXALL",
+        "clue": "Which swimming coach welcomed Lani Pallister into his squad?",
+        "topic": "sports",
+        "source": {
+          "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "LEIPZIG",
+        "clue": "Which German club blocked Arsenal's January move for Antonio Nusa?",
+        "topic": "sports",
+        "source": {
+          "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+          "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 2,
+        "answer": "NORTJE",
+        "clue": "Which South African bowler claimed six wickets with a fiery pace barrage?",
+        "topic": "sports",
+        "source": {
+          "title": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/headline",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "VERGARA",
+        "clue": "Which economist or official commented on Australian Bureau of Statistics jobs data?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses ",
+          "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 5,
+        "answer": "BUSH",
+        "clue": "Which US president learned of forces striking Iraq only after bombs fell?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "GOLDSMITH",
+        "clue": "Which legendary concert promoter behind Live Aid died aged 80?",
+        "topic": "entertainment",
+        "source": {
+          "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+          "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 9,
+        "answer": "HOPE",
+        "clue": "What word titles Andy Burnham's 206-page prospectus for Britain?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 6,
+        "answer": "PAGE",
+        "clue": "Which celebrated 1950s model appeared alongside Clark Gable in a short-form series?",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "published_date": "2026-12-17"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BOXALL"
+          },
+          {
+            "word": "2D",
+            "guess": "LEIPZIG"
+          },
+          {
+            "word": "3A",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "6A",
+            "guess": "GOLDSMITH"
+          },
+          {
+            "word": "5D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "LEIPZIG"
+          },
+          {
+            "word": "3A",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "5D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "6A",
+            "guess": "GOLDSMITH"
+          },
+          {
+            "word": "8A",
+            "guess": "PAGE"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "LEIPZIG"
+          },
+          {
+            "word": "3A",
+            "guess": "NORTJE"
+          },
+          {
+            "word": "5D",
+            "guess": "BUSH"
+          },
+          {
+            "word": "6A",
+            "guess": "GOLDSMITH"
+          },
+          {
+            "word": "7D",
+            "guess": "HOPE"
+          },
+          {
+            "word": "4D",
+            "guess": "VERGARA"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-topic readers, ensure clues rely solely on headline details rather than buried article facts.",
+    "lessons": [
+      "For non-topic readers, ensure clues rely solely on headline details rather than buried article facts."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For non-topic readers, ensure clues rely solely on headline details rather than buried article facts.",
+  "built_on_round": 1
+}

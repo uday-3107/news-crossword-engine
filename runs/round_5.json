@@ -1,0 +1,270 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-23",
+    "grid": [
+      "WERWULF#I",
+      "######A#N",
+      "#V#L##R#V",
+      "RAHUL#A#E",
+      "#N#L##G#R",
+      "#CHAMIE#N",
+      "#E#M####E",
+      "###B####S",
+      "ALBANIANS"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "WERWULF",
+        "clue": "This muddy folk-horror film rampages through medieval England.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+          "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "FARAGE",
+        "clue": "He provides the voiceover for Reform UK's controversial Christmas advertisement.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "INVERNESS",
+        "clue": "Property values in this Scottish area have seen considerable gains according to new data.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+          "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "VANCE",
+        "clue": "This political figure also commented on the legacy of Clint Eastwood.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+          "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "answer": "LULAMBA",
+        "clue": "This horse joins Kitzbuhel and Banbridge in the Boxing Day lineup.",
+        "topic": "sports",
+        "source": {
+          "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "RAHUL",
+        "clue": "This batsman amassed 458 runs at a stunning average of 76 in 2026.",
+        "topic": "sports",
+        "source": {
+          "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "CHAMIE",
+        "clue": "This demographer predicted the impact of immigration policies on US population growth.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+          "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "ALBANIANS",
+        "clue": "Nigel Farage was accused of trying to revive his political fortunes by demonising them.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "6A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "8A",
+            "guess": "ALBANIANS"
+          },
+          {
+            "word": "5D",
+            "guess": "LULAMBA"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "8A",
+            "guess": "ALBANIANS"
+          },
+          {
+            "word": "6A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "2D",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "3D",
+            "guess": "INVERNESS"
+          },
+          {
+            "word": "6A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "7A",
+            "guess": "CHAMIE"
+          },
+          {
+            "word": "8A",
+            "guess": "ALBANIANS"
+          },
+          {
+            "word": "5D",
+            "guess": "DURANZA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. If a non-headline answer is unknown to non-topic readers, make the clue slightly more descriptive by referencing key article details rather than obscure facts.",
+    "lessons": [
+      "If a non-headline answer is unknown to non-topic readers, make the clue slightly more descriptive by referencing key article details rather than obscure facts."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. When answers are absent from headlines, make clues reference specific headline details rather than obscure article facts.",
+    "lessons": [
+      "When answers are absent from headlines, make clues reference specific headline details rather than obscure article facts."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "When answers are absent from headlines, make clues reference specific headline details rather than obscure article facts.",
+  "built_on_round": 1
+}

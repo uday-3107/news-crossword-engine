@@ -1,0 +1,119 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-17",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "distance_from_target": 1,
+    "lesson": "Headline-derived clues were too transparent for non-topic players, while knowledge-based clues relying on full-article details were too obscure.",
+    "changes": {
+      "headline_answers": {
+        "from": 4,
+        "to": 3
+      },
+      "clue_guidance": {
+        "from": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues.",
+        "to": "Draft lively clues under 14 words balancing accessibility and difficulty. For answers in the headline, use partial wordplay or synonyms rather than direct lifts to challenge non-topic readers. For answers outside the headline, anchor clues in widely known contextual details from the article's opening paragraph rather than deep trivia, ensuring topic fans can solve them while giving casual headline readers a fair deduction path."
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-18",
+    "solved": {
+      "sports_fan": 1,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 3
+    },
+    "distance_from_target": 11,
+    "lesson": "Topic fans failed when clues relied on obscure article details, while non-topic readers failed because headline clues used synonyms that were too vague without wider context.",
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3
+        },
+        "to": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        }
+      },
+      "headline_answers": {
+        "from": 3,
+        "to": 4
+      },
+      "clue_guidance": {
+        "from": "Draft lively clues under 14 words balancing accessibility and difficulty. For answers in the headline, use partial wordplay or synonyms rather than direct lifts to challenge non-topic readers. For answers outside the headline, anchor clues in widely known contextual details from the article's opening paragraph rather than deep trivia, ensuring topic fans can solve them while giving casual headline readers a fair deduction path.",
+        "to": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path."
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-21",
+    "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 1
+    },
+    "distance_from_target": 7,
+    "lesson": "Overly obscure trivia and non-headline clues failed because they lacked clear contextual links, preventing non-topic readers from deducing answers.",
+    "changes": {
+      "topic_mix": {
+        "from": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "to": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3
+        }
+      },
+      "headline_answers": {
+        "from": 4,
+        "to": 5
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-22",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "distance_from_target": 0,
+    "lesson": "Direct headline words let non-topic readers guess easily, while opening-paragraph facts for non-headline clues proved too obscure for outsiders.",
+    "changes": {
+      "clue_guidance": {
+        "from": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, use clear thematic synonyms rather than direct lifts to challenge non-topic readers while keeping them guessable. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than deep trivia, ensuring topic fans can easily solve them while giving casual readers a logical deduction path.",
+        "to": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline-derived answers, replace direct lifts with clear thematic synonyms to challenge non-topic readers. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path."
+      }
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-23",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 3
+    },
+    "distance_from_target": 4,
+    "lesson": "Headline-derived clues proved too transparent for outsiders, while non-headline clues often lacked sufficient opening-paragraph context for non-topic players.",
+    "changes": {
+      "clue_guidance": {
+        "from": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline-derived answers, replace direct lifts with clear thematic synonyms to challenge non-topic readers. For non-headline answers, anchor clues strictly in universally recognized opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path.",
+        "to": "Draft lively clues under 14 words balancing accessibility and difficulty. For headline answers, disguise direct keyword lifts with clever thematic wordplay to challenge non-topic readers. For non-headline answers, anchor clues strictly in prominent opening-paragraph facts rather than niche details, ensuring in-topic fans can easily solve them while outsiders retain a logical deduction path."
+      }
+    }
+  }
+]

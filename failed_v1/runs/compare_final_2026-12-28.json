@@ -1,0 +1,204 @@
+{
+  "puzzle_id": "final-2026-12-28",
+  "news_date": "2026-12-28",
+  "grid": [
+    "EARNINGS#",
+    "#M####E#H",
+    "#B####N#I",
+    "#I##D#R#S",
+    "AGREEMENT",
+    "#U##C###O",
+    "MIXTAPE#R",
+    "#T##D###Y",
+    "MYSTERY##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "EARNINGS",
+      "clue": "Financial compensation from outside interests and jobs.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "AMBIGUITY",
+      "clue": "Unclear silence found unacceptable by letter-writing MPs.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GENRE",
+      "clue": "Musical style given a contemporary shoegaze update.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "HISTORY",
+      "clue": "The record books containing past achievements and totals.",
+      "topic": "sports",
+      "source": {
+        "title": " Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa ",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "DECADE",
+      "clue": "Ten-year span shaped by a designer's automotive range.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Paul Bracq obituary",
+        "url": "https://www.theguardian.com/business/2026/dec/28/paul-bracq-obituary",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AGREEMENT",
+      "clue": "Formal contract extension leading up to a major event.",
+      "topic": "sports",
+      "source": {
+        "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+        "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MIXTAPE",
+      "clue": "Sprawling musical collection offering malleable alternative sounds.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MYSTERY",
+      "clue": "Genuine uncertainty surrounding a coach's future.",
+      "topic": "sports",
+      "source": {
+        "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+        "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

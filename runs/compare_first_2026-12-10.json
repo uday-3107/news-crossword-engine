@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "first-2026-12-10",
+  "news_date": "2026-12-10",
+  "grid": [
+    "#CROATIA#",
+    "D#O#####S",
+    "A#B#####I",
+    "LIEBERMAN",
+    "T#R#####G",
+    "RATCLIFFE",
+    "E#S###U#R",
+    "Y#O###R##",
+    "##NIGHY##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CROATIA",
+      "clue": "Country where England won the European futsal championship.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
+        "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ROBERTSON",
+      "clue": "BBC rugby commentator who died aged 81.",
+      "topic": "sports",
+      "source": {
+        "title": "Ian Robertson’s death marks final fade out from rugby union’s Fab Four voices",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/ian-robertson-scotland-former-bbc-rugby-union-commentator-dies-aged-81",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DALTREY",
+      "clue": "Roger who played a street balladeer in Mack the Knife.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+        "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SINGER",
+      "clue": "Alvy whose relationship with Annie Hall is compared to darts.",
+      "topic": "sports",
+      "source": {
+        "title": "Bigger stage and the scent of blood: Luke Littler looks mortal as world darts begins",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/luke-littler-looks-mortal-world-championship-darts",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LIEBERMAN",
+      "clue": "Viridiana who co-directed the Basquiat documentary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jean-Michel Basquiat review – dazzling life of New York painter homes in on cult of celebrity",
+        "url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "RATCLIFFE",
+      "clue": "Row put behind him by Ben Ainslie before his 2027 tilt.",
+      "topic": "sports",
+      "source": {
+        "title": "Ben Ainslie puts Ratcliffe row behind him to skipper GB in 2027 America’s Cup tilt",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/ben-ainslie-back-in-the-boat-one-last-time-to-skipper-gb-2027-americas-cup-tilt",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "FURY",
+      "clue": "Boxer ranked No 3 in the heavyweight division.",
+      "topic": "sports",
+      "source": {
+        "title": "Tyson Fury v Anthony Joshua: what’s at stake and how to watch the fight",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/tyson-fury-anthony-joshua-explainer-boxing-how-to-watch-start-time",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NIGHY",
+      "clue": "Actor who won an outstanding contribution prize at the BIFA awards.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+        "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CROATIA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROBERTSON"
+        },
+        {
+          "word": "4D",
+          "guess": "SINGER"
+        },
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "7D",
+          "guess": "FURY"
+        },
+        {
+          "word": "8A",
+          "guess": "NIGHY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROBERTSON"
+        },
+        {
+          "word": "3D",
+          "guess": "DALTREY"
+        },
+        {
+          "word": "5A",
+          "guess": "LIEBERMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "8A",
+          "guess": "NIGHY"
+        },
+        {
+          "word": "7D",
+          "guess": "FURY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

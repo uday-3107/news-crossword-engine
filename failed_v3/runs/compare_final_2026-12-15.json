@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "#VASSEUR#",
+    "###M#####",
+    "##ZIONISM",
+    "###T###H#",
+    "D##HUGHES",
+    "O######D#",
+    "N##SURREY",
+    "N######U#",
+    "ACCENTURE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "VASSEUR",
+      "clue": "Whose resignation as team principal caught the Formula One world napping?",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SMITH",
+      "clue": "Who assumes the Australia captaincy for the second match against New Zealand?",
+      "topic": "sports",
+      "source": {
+        "title": "Hazlewood joins Cummins on sidelines for Adelaide Test with Steve Smith to assume Australia captaincy",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ZIONISM",
+      "clue": "What movement's comparison to racism sparked a major policy controversy for the Green Party?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Equality watchdog clears Greens over ‘Zionism is racism’ motion",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SHEDEUR",
+      "clue": "Whose performance leading Cleveland to victory brought his famous father to tears?",
+      "topic": "sports",
+      "source": {
+        "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DONNA",
+      "clue": "What was the name of the darts pundit's late wife who sadly passed away?",
+      "topic": "sports",
+      "source": {
+        "title": "Darts pundit Wayne Mardle on learning to cope with grief: ‘I decided to fight rather than sink’",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/wayne-mardle-interview-pdc-world-championship-darts",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "HUGHES",
+      "clue": "Which Emmy-nominated documentarian is set to helm the upcoming Netflix series on Johnny Depp?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SURREY",
+      "clue": "In which quaint English county is Iris’s crumbling cottage located in the film?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ACCENTURE",
+      "clue": "Which outsourcer was demanded by NHS England to produce a recovery plan after missing targets?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
+        "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "2D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4D",
+          "guess": "SHEDEUR"
+        },
+        {
+          "word": "5D",
+          "guess": "DONNA"
+        },
+        {
+          "word": "8A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "3A",
+          "guess": "ZIONISM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "2D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3A",
+          "guess": "ZIONISM"
+        },
+        {
+          "word": "6A",
+          "guess": "HUGHES"
+        },
+        {
+          "word": "7A",
+          "guess": "SURREY"
+        },
+        {
+          "word": "8A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3A",
+          "guess": "ZIONISM"
+        },
+        {
+          "word": "8A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "7A",
+          "guess": "SURREY"
+        },
+        {
+          "word": "1A",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "4D",
+          "guess": "SHEDEUR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

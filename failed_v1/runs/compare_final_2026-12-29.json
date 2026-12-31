@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2026-12-29",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##M#D####",
+    "#BASEBALL",
+    "T#N#T##E#",
+    "A#A#R##B#",
+    "R#GROCERY",
+    "I#E#I##O#",
+    "FIRSTMAN#",
+    "F########",
+    "SOPRANO##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MANAGER",
+      "clue": "David Moyes or his counterpart providing a tactical response.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DETROIT",
+      "clue": "Host city where Giants quarterback JJ McCarthy suffered his thumb injury.",
+      "topic": "sports",
+      "source": {
+        "title": "JJ McCarthy set for tests on injured thumb after exiting Giants’ loss to Lions",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BASEBALL",
+      "clue": "Major League owners shut this sport down over an Opening Day ultimatum.",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "LEBRON",
+      "clue": "Basketball superstar mentioned alongside Sue Bird.",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TARIFFS",
+      "clue": "Economic penalties or levies that could potentially be imposed by Washington.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "GROCERY",
+      "clue": "Retail stores where everyday Americans face higher prices at checkout.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FIRSTMAN",
+      "clue": "LA comedy performer and club kid writer-director-star.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SOPRANO",
+      "clue": "Spellbinding opera singer celebrating her 100th birthday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DETROIT"
+        },
+        {
+          "word": "3A",
+          "guess": "BASEBALL"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "1D",
+          "guess": "MANAGER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FIRSTMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "DETROIT"
+        },
+        {
+          "word": "1D",
+          "guess": "MANAGER"
+        },
+        {
+          "word": "5D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "3A",
+          "guess": "BASEBALL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "6A",
+          "guess": "GROCERY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

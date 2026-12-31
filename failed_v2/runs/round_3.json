@@ -1,0 +1,280 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-21",
+    "grid": [
+      "######F##",
+      "DOOMSDAY#",
+      "####T#L##",
+      "####E#S##",
+      "#G##EMERY",
+      "#R##L#T##",
+      "RENFE#T##",
+      "#E##ROOT#",
+      "ANDES####"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "FALSETTO",
+        "clue": "What vocal register did Frankie Valli use with otherworldly skill as the frontman of the Four Seasons?",
+        "topic": "entertainment",
+        "source": {
+          "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+          "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "DOOMSDAY",
+        "clue": "Which Marvel blockbuster movie broke box office records alongside its partner film Dune: Part Three?",
+        "topic": "entertainment",
+        "source": {
+          "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+          "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "STEELERS",
+        "clue": "Which Pittsburgh NFL team tied 13-13 with Baltimore in an ugly, low-scoring game?",
+        "topic": "sports",
+        "source": {
+          "title": "The miserable, Sisyphean Steelers are holding NFL fans hostage",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "answer": "GREEN",
+        "clue": "Cam faced criticism from Matthew Hayden for his light bowling load in the second Test against New Zealand.",
+        "topic": "sports",
+        "source": {
+          "title": "Matthew Hayden blames Cam Green for Mitchell Starc injury amid Australia’s mounting crisis",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/australia-cricket-injury-crisis-matthew-hayden-blames-starc-injury-on-green",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 5,
+        "answer": "EMERY",
+        "clue": "Aston Villa manager Unai drove the signing of striker Nicolas Jackson and acts as a father figure to him.",
+        "topic": "sports",
+        "source": {
+          "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "RENFE",
+        "clue": "Which state rail operator in Spain reported unauthorised corporate system access days after a cyber-attack hit European travel?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 5,
+        "answer": "ROOT",
+        "clue": "Joe inspired England during a rare away Test win against the top-ranked side nearly 11 years prior.",
+        "topic": "sports",
+        "source": {
+          "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "ANDES",
+        "clue": "High levels of snowmelt in which mountain range were blamed by a mining company for triggering a toxic spill?",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published_date": "2026-12-21"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "DOOMSDAY"
+          },
+          {
+            "word": "3D",
+            "guess": "STEELERS"
+          },
+          {
+            "word": "4D",
+            "guess": "GREEN"
+          },
+          {
+            "word": "5A",
+            "guess": "EMERY"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FALSETTO"
+          },
+          {
+            "word": "2A",
+            "guess": "DOOMSDAY"
+          },
+          {
+            "word": "3D",
+            "guess": "STEELERS"
+          },
+          {
+            "word": "4D",
+            "guess": "GREEN"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5A",
+            "guess": "EMERY"
+          },
+          {
+            "word": "8A",
+            "guess": "ANDES"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FALSETTO"
+          },
+          {
+            "word": "2A",
+            "guess": "DOOMSDAY"
+          },
+          {
+            "word": "3D",
+            "guess": "STEELERS"
+          },
+          {
+            "word": "4D",
+            "guess": "GREEN"
+          },
+          {
+            "word": "6A",
+            "guess": "RENFE"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "8A",
+            "guess": "ANDES"
+          },
+          {
+            "word": "5A",
+            "guess": "EMERY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "For out-of-topic clues, embed explicit industry terms and specific article nouns so readers relying on headlines alone can deduce the answer."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 2,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers.",
+  "built_on_round": 2
+}

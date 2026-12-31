@@ -1,0 +1,278 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-22",
+    "grid": [
+      "###T#####",
+      "###U####G",
+      "#PAGE#K#R",
+      "H##G#MOLE",
+      "M##L##N#E",
+      "ROBERTSON",
+      "C#####T#S",
+      "######A##",
+      "DONALDSON"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "TUGGLE",
+        "clue": "The 1980s NFL star whose life inspired the sports drama film Mr Irrelevant.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+          "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "GREENS",
+        "clue": "Political party proposing a UK network of community diners to tackle loneliness.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Greens propose UK network of community diners to tackle cost of living and loneliness",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "PAGE",
+        "clue": "MCG curator who utilized drones to avoid another short Boxing Day Test.",
+        "topic": "sports",
+        "source": {
+          "title": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "KONSTAS",
+        "clue": "This young Australian opener emerged as a surprise call-up for the Boxing Day Test.",
+        "topic": "sports",
+        "source": {
+          "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 1,
+        "answer": "HMRC",
+        "clue": "Tax office reprimanded by the watchdog after hackers stole 8.5 million people's data.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 6,
+        "answer": "MOLE",
+        "clue": "Adrian, the misunderstood teenager famously brought to television as a diarist.",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "ROBERTSON",
+        "clue": "The shock January removal of this All Blacks coach rippled through rugby.",
+        "topic": "sports",
+        "source": {
+          "title": "The Breakdown | Twickenham magic, Wales’s heroics, Red Roses beaten: rugby union’s 15 defining moments of 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "DONALDSON",
+        "clue": "Disgraced former MP Jeffrey whose UUP past was investigated after child abuse convictions.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+          "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "GREENS"
+          },
+          {
+            "word": "3A",
+            "guess": "PAGE"
+          },
+          {
+            "word": "4D",
+            "guess": "KONSTAS"
+          },
+          {
+            "word": "5D",
+            "guess": "HMRC"
+          },
+          {
+            "word": "6A",
+            "guess": "MOLE"
+          },
+          {
+            "word": "7A",
+            "guess": "ROBERTSON"
+          },
+          {
+            "word": "8A",
+            "guess": "DONALDSON"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "TUGGLE"
+          },
+          {
+            "word": "2D",
+            "guess": "GREENS"
+          },
+          {
+            "word": "4D",
+            "guess": "KONSTAS"
+          },
+          {
+            "word": "5D",
+            "guess": "HMRC"
+          },
+          {
+            "word": "6A",
+            "guess": "MOLE"
+          },
+          {
+            "word": "8A",
+            "guess": "DONALDSON"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "GREENS"
+          },
+          {
+            "word": "4D",
+            "guess": "KONSTAS"
+          },
+          {
+            "word": "5D",
+            "guess": "HMRC"
+          },
+          {
+            "word": "6A",
+            "guess": "MOLE"
+          },
+          {
+            "word": "8A",
+            "guess": "DONALDSON"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-topic readers seeing only headlines, ensure clues rely more on headline keywords rather than hidden details inside full articles.",
+    "lessons": [
+      "For non-topic readers seeing only headlines, ensure clues rely more on headline keywords rather than hidden details inside full articles."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. If a non-headline answer is unknown to non-topic readers, make the clue slightly more descriptive by referencing key article details rather than obscure facts.",
+    "lessons": [
+      "If a non-headline answer is unknown to non-topic readers, make the clue slightly more descriptive by referencing key article details rather than obscure facts."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "If a non-headline answer is unknown to non-topic readers, make the clue slightly more descriptive by referencing key article details rather than obscure facts.",
+  "built_on_round": 1
+}

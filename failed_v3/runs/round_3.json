@@ -1,0 +1,262 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-21",
+    "grid": [
+      "##W###O#M",
+      "##A#T#B#I",
+      "HENRIKSEN",
+      "##D#R#E#N",
+      "#LEVIES#E",
+      "##R#C#S#S",
+      "##E#O#I#O",
+      "##R##ROOT",
+      "MAS###N#A"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "WANDERERS",
+        "clue": "Ground hosting the impressive active coaching masterclass by England.",
+        "topic": "sports",
+        "source": {
+          "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "OBSESSION",
+        "clue": "Breakout horror movie that grossed over $500m on a tiny budget.",
+        "topic": "entertainment",
+        "source": {
+          "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+          "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "MINNESOTA",
+        "clue": "Midwestern state whose football team played in the game of the linebacker's injury.",
+        "topic": "sports",
+        "source": {
+          "title": "Lions’ Jack Campbell out of hospital and ‘making progress’ weeks after serious neck injury",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "TIRICO",
+        "clue": "Broadcaster who shared encouraging recovery news on Sunday Night Football.",
+        "topic": "sports",
+        "source": {
+          "title": "Lions’ Jack Campbell out of hospital and ‘making progress’ weeks after serious neck injury",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "HENRIKSEN",
+        "clue": "Prolific sci-fi and horror actor who passed away at age 86.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+          "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "LEVIES",
+        "clue": "Costly 10% trade penalties delayed to help local carmakers battle Chinese rivals.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 6,
+        "answer": "ROOT",
+        "clue": "Centurion who previously inspired a famous away Test victory eleven years ago.",
+        "topic": "sports",
+        "source": {
+          "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "MAS",
+        "clue": "Mining minister who called a toxic environmental contamination situation completely unacceptable.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published_date": "2026-12-21"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "WANDERERS"
+          },
+          {
+            "word": "3D",
+            "guess": "MINNESOTA"
+          },
+          {
+            "word": "4D",
+            "guess": "TIRICO"
+          },
+          {
+            "word": "5A",
+            "guess": "HENRIKSEN"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "5A",
+            "guess": "HENRIKSEN"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 2
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 0
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly.",
+    "lessons": [
+      "Make out-of-topic clues harder by testing body text details instead of obvious headline words so non-readers guess incorrectly."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines.",
+    "lessons": [
+      "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines.",
+  "built_on_round": 1
+}

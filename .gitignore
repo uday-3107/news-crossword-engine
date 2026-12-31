@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# downloaded news (full article text) and model cache
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local tools, backups and one-off scripts
+.DS_Store
+.vscode/
+.idea/
+.opencode/
+*.zip
+creator.before_factcheck.py
+add_factcheck.py

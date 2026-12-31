@@ -1,0 +1,276 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-23",
+    "grid": [
+      "E#RAHUL##",
+      "A###O####",
+      "S#BARRY#Z",
+      "T#U#M###O",
+      "WERWULF#O",
+      "O#N#Z###P",
+      "O#H#####L",
+      "D#ALBANIA",
+      "##M######"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "EASTWOOD",
+        "clue": "Multi-award-winning legend Clint ___ cultivated a legendary status over an eight-decade career.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Clint Eastwood – a monumental figure in movie-making",
+          "url": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "RAHUL",
+        "clue": "India batsman KL ___ scored 458 runs at an average of 76 in 2026 Tests.",
+        "topic": "sports",
+        "source": {
+          "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "HORMUZ",
+        "clue": "A series of attacks on vessels in the strait of ___ had recently pushed oil prices higher.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "BARRY",
+        "clue": "Michael van Gerwen defeated Ireland’s Keane ___ 3-1 at the PDC World Championship.",
+        "topic": "sports",
+        "source": {
+          "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "BURNHAM",
+        "clue": "Andy ___ put forward plans to replace the House of Lords with an elected senate.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "ZOOPLA",
+        "clue": "Property website ___ reported that the UK north-south house price divide is at its narrowest in 15 years.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+          "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "WERWULF",
+        "clue": "Robert Eggers’ medieval folk-horror film titled ___ rampages through mud and rain in Englonde.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+          "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "ALBANIA",
+        "clue": "Prime minister Edi Rama of ___ traded barbs with Nigel Farage on X over demonising migrants.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "2A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "4A",
+            "guess": "BARRY"
+          },
+          {
+            "word": "6A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "2A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "6A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "3D",
+            "guess": "HORMUZ"
+          },
+          {
+            "word": "7A",
+            "guess": "ALBANIA"
+          },
+          {
+            "word": "4D",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4A",
+            "guess": "BARRY"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EASTWOOD"
+          },
+          {
+            "word": "2A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "3D",
+            "guess": "HORMUZ"
+          },
+          {
+            "word": "4A",
+            "guess": "BARRY"
+          },
+          {
+            "word": "4D",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "5D",
+            "guess": "ZOOPLA"
+          },
+          {
+            "word": "6A",
+            "guess": "WERWULF"
+          },
+          {
+            "word": "7A",
+            "guess": "ALBANIA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 3,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Make non-headline clues for non-topic readers self-contained by embedding explicit category keywords and definitive situational context directly in the sentence.",
+  "built_on_round": 2
+}

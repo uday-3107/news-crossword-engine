@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-10",
+  "news_date": "2026-12-10",
+  "grid": [
+    "#PALACE##",
+    "###I#O###",
+    "###T#X###",
+    "#J#T##K##",
+    "BOYLE#H##",
+    "#S#E##A##",
+    "THORNING#",
+    "#U#######",
+    "PATTINSON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "PALACE",
+      "clue": "At which London venue do the hills come alive with darts contenders?",
+      "topic": "sports",
+      "source": {
+        "title": "Bigger stage and the scent of blood: Luke Littler looks mortal as world darts begins",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/luke-littler-looks-mortal-world-championship-darts",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "LITTLER",
+      "clue": "Which young darts sensation is fancied to win a third straight title?",
+      "topic": "sports",
+      "source": {
+        "title": "Bigger stage and the scent of blood: Luke Littler looks mortal as world darts begins",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/luke-littler-looks-mortal-world-championship-darts",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "COX",
+      "clue": "Which DJ and former scaffolder answered questions on techno and drag racing?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I refuse to feel bad about my OBE’: DJ Carl Cox on his scaffolder days, staying punk – and drag racing at 250mph",
+        "url": "https://www.theguardian.com/music/2026/dec/10/i-refuse-to-feel-bad-about-my-obe-dj-carl-cox-on-his-scaffolder-days-staying-punk-and-drag-racing-at-250mph",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "JOSHUA",
+      "clue": "Which boxer faces Tyson Fury in their long-awaited professional bout?",
+      "topic": "sports",
+      "source": {
+        "title": "Tyson Fury v Anthony Joshua: what’s at stake and how to watch the fight",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/tyson-fury-anthony-joshua-explainer-boxing-how-to-watch-start-time",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "KHAN",
+      "clue": "Which politician plans to seek an unprecedented fourth term as London mayor?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+        "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BOYLE",
+      "clue": "Who served as the artistic director of the 2012 London Olympics opening ceremony?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mark Tildesley obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/10/mark-tildesley-obituary",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "THORNING",
+      "clue": "Which former prime minister of Denmark owns equity in Palo Alto Networks?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stephen Kinnock faces scrutiny over wife’s links to NHS cybersecurity firm",
+        "url": "https://www.theguardian.com/politics/2026/dec/10/stephen-kinnock-scrutiny-wife-helle-thorning-schmidt-palo-alto-networks-nhs",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PATTINSON",
+      "clue": "Which actor playing Batman has been cast as the new 007?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
+        "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "3D",
+          "guess": "COX"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "5D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "3D",
+          "guess": "COX"
+        },
+        {
+          "word": "5D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "BOYLE"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "1A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COX"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "5D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "7A",
+          "guess": "THORNING"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

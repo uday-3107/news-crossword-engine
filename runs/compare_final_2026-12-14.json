@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "REINER##P",
+    "#X######A",
+    "NICK#P##R",
+    "#L###O##T",
+    "SECRETARY",
+    "#####T###",
+    "LEAGUE###",
+    "#####DEAL",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "REINER",
+      "clue": "Director whose son clarified facts surrounding his parents' tragic death",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+        "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "EXILE",
+      "clue": "Status ended for the England seamer after his summer of disciplinary problems",
+      "topic": "sports",
+      "source": {
+        "title": "Brydon Carse lands double England recall to end exile after disciplinary issues",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/brydon-carse-double-england-cricket-recall-end-exile",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PARTY",
+      "clue": "Festive event where the fatal dispute was alleged to have taken place",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+        "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NICK",
+      "clue": "Son of the director accused of murdering his parents in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+        "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "POTTED",
+      "clue": "Type of tree that can be kept outside for most of the year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A replica parliament would be cheaper | Brief letters ",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/a-replica-parliament-would-be-cheaper",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SECRETARY",
+      "clue": "Role held by the man who fought the government's trade union ban",
+      "topic": "current_affairs",
+      "source": {
+        "title": "John Sheldon obituary",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/john-sheldon-obituary",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LEAGUE",
+      "clue": "Type of Pakistan cricket competition the England star was barred from joining",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "DEAL",
+      "clue": "Reported £1m-a-year arrangement bringing the All Black to the English league",
+      "topic": "sports",
+      "source": {
+        "title": "All Black Beauden Barrett to join Bristol in 2027 on reported £1m-a-year deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "REINER"
+        },
+        {
+          "word": "2D",
+          "guess": "EXILE"
+        },
+        {
+          "word": "4A",
+          "guess": "NICK"
+        },
+        {
+          "word": "8A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "REINER"
+        },
+        {
+          "word": "2D",
+          "guess": "EXILE"
+        },
+        {
+          "word": "3D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "4A",
+          "guess": "NICK"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "8A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "REINER"
+        },
+        {
+          "word": "2D",
+          "guess": "EXILE"
+        },
+        {
+          "word": "5D",
+          "guess": "POTTED"
+        },
+        {
+          "word": "6A",
+          "guess": "SECRETARY"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "8A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

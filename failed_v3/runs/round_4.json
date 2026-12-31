@@ -1,0 +1,254 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-22",
+    "grid": [
+      "#WATCHDOG",
+      "######A##",
+      "###SYSTEM",
+      "##J###A#O",
+      "##U#S###M",
+      "##N#PHONE",
+      "##G#O###N",
+      "##L#R###T",
+      "CREATURES"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "WATCHDOG",
+        "clue": "The body that reprimanded the tax office for its failure.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "DATA",
+        "clue": "What was stolen from 8.5 million taxpayers in the breach.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "SYSTEM",
+        "clue": "The infrastructure that had an unpatched vulnerability for hackers.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "MOMENTS",
+        "clue": "What the article calls the 15 defining events of the rugby year.",
+        "topic": "sports",
+        "source": {
+          "title": "The Breakdown | Twickenham magic, Wales’s heroics, Red Roses beaten: rugby union’s 15 defining moments of 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "answer": "JUNGLE",
+        "clue": "The environment where the rumble of the fifth film occurs.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+          "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 5,
+        "answer": "SPORT",
+        "clue": "What the cricketer appears to play differently from everyone else.",
+        "topic": "sports",
+        "source": {
+          "title": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing ",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 5,
+        "answer": "PHONE",
+        "clue": "A detail stolen from a person in the data breach.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "CREATURES",
+        "clue": "Mystic entities that appear in the fifth installment of the series.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+          "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 0
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DATA"
+          },
+          {
+            "word": "5D",
+            "guess": "JUNGLE"
+          },
+          {
+            "word": "8A",
+            "guess": "CREATURES"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DATA"
+          },
+          {
+            "word": "4D",
+            "guess": "MOMENTS"
+          },
+          {
+            "word": "5D",
+            "guess": "JUNGLE"
+          },
+          {
+            "word": "6D",
+            "guess": "SPORT"
+          },
+          {
+            "word": "7A",
+            "guess": "PHONE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines.",
+    "lessons": [
+      "For non-headline answers, make clues specific enough to solve using the headline alone, since non-experts only read headlines."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 5,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+    "lessons": [
+      "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "For non-headline answers, base clues on specific headline keywords rather than hidden article details so non-expert readers can deduce them.",
+  "built_on_round": 1
+}

@@ -1,0 +1,276 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-22",
+    "grid": [
+      "DRONES##S",
+      "#O####F#T",
+      "#B#SHARPE",
+      "#E####A#W",
+      "KREMLIN#A",
+      "#T#I##K#R",
+      "#S#L##I#T",
+      "NOVEMBER#",
+      "#N#S#####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "DRONES",
+        "clue": "New tech adopted by the MCG curator to track balls.",
+        "topic": "sports",
+        "source": {
+          "title": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "ROBERTSON",
+        "clue": "New Zealand rugby union coach sacked after 27 Tests.",
+        "topic": "sports",
+        "source": {
+          "title": "The Breakdown | Twickenham magic, Wales’s heroics, Red Roses beaten: rugby union’s 15 defining moments of 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "STEWART",
+        "clue": "Actor who portrayed a man who lassoed the moon on screen.",
+        "topic": "entertainment",
+        "source": {
+          "title": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
+          "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 7,
+        "answer": "FRANKIE",
+        "clue": "Johnny Flynn character lightening the mood in a hit crime show.",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Full marks from me!’ It’s your top TV of 2026",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "SHARPE",
+        "clue": "Irish Olympian whose cycling medals were stolen in Cambridge.",
+        "topic": "sports",
+        "source": {
+          "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "KREMLIN",
+        "clue": "Russian seat of power noted by villagers fearing retaliation.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+          "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 5,
+        "col": 4,
+        "answer": "MILES",
+        "clue": "Memphis football player who died after a medical emergency.",
+        "topic": "sports",
+        "source": {
+          "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "NOVEMBER",
+        "clue": "Late autumn month when UK state borrowing was lower than expected.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK borrows less than expected in November as debt interest rates fall",
+          "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "ROBERTSON"
+          },
+          {
+            "word": "5A",
+            "guess": "SHARPE"
+          },
+          {
+            "word": "7D",
+            "guess": "MILES"
+          },
+          {
+            "word": "8A",
+            "guess": "NOVEMBER"
+          },
+          {
+            "word": "1A",
+            "guess": "DRONES"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "STEWART"
+          },
+          {
+            "word": "4D",
+            "guess": "FRANKIE"
+          },
+          {
+            "word": "8A",
+            "guess": "NOVEMBER"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7D",
+            "guess": "MILES"
+          },
+          {
+            "word": "8A",
+            "guess": "NOVEMBER"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 2
+      }
+    ]
+  },
+  "strategy": {
+    "topic_mix": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "headline_answers": 2,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "For non-headline out-of-topic clues, embed explicit geographic or organizational domain anchors directly into the clue text to guide unassisted solvers."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "next": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4
+    },
+    "headline_answers": 4,
+    "clue_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues. Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures. Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them.",
+    "lessons": [
+      "Ensure non-headline clues for out-of-topic readers contain stronger contextual anchors from the article text to prevent widespread guessing failures.",
+      "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them."
+    ],
+    "base_guidance": "Write a clear, lively clue of at most 14 words that tests knowledge of the story. Mix easy and medium clues."
+  },
+  "lesson": "Add distinctive factual details from the article text to non-headline clues so out-of-topic readers can solve them.",
+  "built_on_round": 2
+}
