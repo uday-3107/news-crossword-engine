@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####B#C##",
+    "B##FARAGE",
+    "R###D#S##",
+    "U#FLEMING",
+    "S#R#N#N#U",
+    "S#Y#O#O#R",
+    "E###C###N",
+    "LOUGHNANE",
+    "S#######Y"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BADENOCH",
+      "clue": "Kemi faced criticism alongside Nigel Farage for silence over Cuba.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CASINO",
+      "clue": "Wigan venue that drew millions of fans for all-nighter events.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
+        "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BRUSSELS",
+      "clue": "European city where a famous actor grew up dreaming of stardom.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "FARAGE",
+      "clue": "Nigel was accused of being remarkably relaxed about an attack on Havana.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "FLEMING",
+      "clue": "Stephen wants to educate players after old faults were exposed.",
+      "topic": "sports",
+      "source": {
+        "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "FRY",
+      "clue": "Hannah reveals the knotty science behind a popular reality television show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GURNEY",
+      "clue": "Daryl was beaten 4-0 by a veteran Scottish darts star.",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "LOUGHNANE",
+      "clue": "Billy smashed a British calendar year riding record with four winners.",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "5A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "6D",
+          "guess": "GURNEY"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "3D",
+          "guess": "BRUSSELS"
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRY"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "5D",
+          "guess": "THE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

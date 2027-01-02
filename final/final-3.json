@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#ROBBY###",
+    "####E#K#A",
+    "FERRARI#T",
+    "E#E#R#O#K",
+    "R#D#S#S#I",
+    "Y#S###K#N",
+    "##H#####S",
+    "FRANCISCO",
+    "##W#####N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ROBBY",
+      "clue": "Burnout physician returning from a sabbatical in a smash-hit medical drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-shows-to-stream-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BEARS",
+      "clue": "Chicago NFL franchise facing a high-stakes divisional showdown against Detroit.",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "KIOSK",
+      "clue": "Leeds-tronica duo dancing with the ghosts of Cabaret Voltaire.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ATKINSON",
+      "clue": "English cricketer who noted a positive change in training under a new regime.",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FERRARI",
+      "clue": "Longtime partner married by Nigel Farage in a secret New Year's Eve ceremony.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "FERY",
+      "clue": "British men's No 1 player teaming up with a childhood friend in Sydney.",
+      "topic": "sports",
+      "source": {
+        "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "REDSHAW",
+      "clue": "Letter writer offering reassurance to an actor about musical preferences.",
+      "topic": "entertainment",
+      "source": {
+        "title": "If jazz isn’t your jam, don’t worry | Letter",
+        "url": "https://www.theguardian.com/music/2027/jan/01/if-jazz-isnt-your-jam-dont-worry",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "FRANCISCO",
+      "clue": "California city where a revolutionary touchscreen device was first unveiled.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The iPhone is turning 20: share your memories ",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BEARS"
+        },
+        {
+          "word": "3D",
+          "guess": "KIOSK"
+        },
+        {
+          "word": "4D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5A",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "5D",
+          "guess": "FERY"
+        },
+        {
+          "word": "7A",
+          "guess": "CUPERTINO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROBBY"
+        },
+        {
+          "word": "2D",
+          "guess": "BEARS"
+        },
+        {
+          "word": "3D",
+          "guess": "KIOSK"
+        },
+        {
+          "word": "4D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5A",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "5D",
+          "guess": "FERY"
+        },
+        {
+          "word": "6D",
+          "guess": "REDSHAW"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BEARS"
+        },
+        {
+          "word": "3D",
+          "guess": "KIOSK"
+        },
+        {
+          "word": "5A",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "5D",
+          "guess": "FERY"
+        },
+        {
+          "word": "4D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCISCO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

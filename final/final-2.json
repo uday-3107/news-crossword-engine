@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#####N###",
+    "##S#BEACH",
+    "LYON#A##A",
+    "##M#GLASS",
+    "##E#####F",
+    "#TRUMP##O",
+    "##S#####R",
+    "FLEETWOOD",
+    "##T######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NEAL",
+      "clue": "Which midfielder had his contract terminated by Fleetwood Town over a non-football incident?",
+      "topic": "sports",
+      "source": {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "SOMERSET",
+      "clue": "To which county did Jane relocate for work and family reasons before getting trapped by the housing market?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+        "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "BEACH",
+      "clue": "Which coastal setting completes the title of Philip Glass's famous 1993 opera recording?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "HASFORD",
+      "clue": "Which Vietnam veteran and author wrote the semi-autobiographical novel The Short-Timers?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "LYON",
+      "clue": "Which veteran spinner is set to return to the Australia squad for the India tour?",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "GLASS",
+      "clue": "Whose pulsing, minimalist music is celebrated as profoundly soothing ahead of his 90th birthday?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "TRUMP",
+      "clue": "Which US president signed a bill banning Chinese car sales in the US until at least 2042?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "FLEETWOOD",
+      "clue": "Which League Two club terminated Harrison Neal's contract for gross misconduct?",
+      "topic": "sports",
+      "source": {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "FLEETWOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BEACH"
+        },
+        {
+          "word": "4D",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "FLEETWOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "2D",
+          "guess": "SOMERSET"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "FLEETWOOD"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

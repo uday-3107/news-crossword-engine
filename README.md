@@ -75,6 +75,18 @@ Read this as promising, not conclusive:
 - The rule for choosing the final strategy was changed after the noise test, then these days were compared again.
 - Rate limits sometimes switched the Gemini model during a run.
 
+## Final run
+
+Words solved out of 8. All three files pass `check_puzzle.py`.
+
+| Puzzle | News date | Sports | Entertainment | Current affairs |
+| --- | --- | --- | --- | --- |
+| final-1 | 30 Dec 2026 | 7 | 6 | 4 |
+| final-2 | 31 Dec 2026 | 6 | 7 | 6 |
+| final-3 | 1 Jan 2027 | 5 | 7 | 6 |
+
+5 of 9 persona plays solved 5-6 words. The other 4 were off by one.
+
 ## Project structure
 
 ```
